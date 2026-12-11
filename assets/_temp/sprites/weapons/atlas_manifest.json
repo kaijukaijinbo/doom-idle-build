@@ -1,0 +1,84 @@
+{
+  "pages": [
+    {
+      "file": "atlas_weapons_0.png",
+      "width": 1166,
+      "height": 124,
+      "sprite_count": 6
+    }
+  ],
+  "sprites": {
+    "FARM_RABBIT_FIREARM_fidle.png": {
+      "atlas_file": "atlas_weapons_0.png",
+      "page": 0,
+      "x": 2,
+      "y": 2,
+      "w": 192,
+      "h": 120,
+      "u0": 0.001715,
+      "v0": 0.016129,
+      "u1": 0.166381,
+      "v1": 0.983871
+    },
+    "FARM_RABBIT_FIREARM_fswayA.png": {
+      "atlas_file": "atlas_weapons_0.png",
+      "page": 0,
+      "x": 196,
+      "y": 2,
+      "w": 192,
+      "h": 120,
+      "u0": 0.168096,
+      "v0": 0.016129,
+      "u1": 0.332762,
+      "v1": 0.983871
+    },
+    "FARM_RABBIT_FIREARM_fswayB.png": {
+      "atlas_file": "atlas_weapons_0.png",
+      "page": 0,
+      "x": 390,
+      "y": 2,
+      "w": 192,
+      "h": 120,
+      "u0": 0.334477,
+      "v0": 0.016129,
+      "u1": 0.499142,
+      "v1": 0.983871
+    },
+    "SHIP_XENO_CARBINE_fidle.png": {
+      "atlas_file": "atlas_weapons_0.png",
+      "page": 0,
+      "x": 584,
+      "y": 2,
+      "w": 192,
+      "h": 120,
+      "u0": 0.500858,
+      "v0": 0.016129,
+      "u1": 0.665523,
+      "v1": 0.983871
+    },
+    "SHIP_XENO_CARBINE_fswayA.png": {
+      "atlas_file": "atlas_weapons_0.png",
+      "page": 0,
+      "x": 778,
+      "y": 2,
+      "w": 192,
+      "h": 120,
+      "u0": 0.667238,
+      "v0": 0.016129,
+      "u1": 0.831904,
+      "v1": 0.983871
+    },
+    "SHIP_XENO_CARBINE_fswayB.png": {
+      "atlas_file": "atlas_weapons_0.png",
+      "page": 0,
+      "x": 972,
+      "y": 2,
+      "w": 192,
+      "h": 120,
+      "u0": 0.833619,
+      "v0": 0.016129,
+      "u1": 0.998285,
+      "v1": 0.983871
+    }
+  }
+}

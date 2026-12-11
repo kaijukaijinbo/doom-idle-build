@@ -1,0 +1,24 @@
+{
+  "seals": [
+    {
+      "id": "FARM_SEAL_BARN_DOOR",
+      "theme": "farmer",
+      "rarity": 1.0
+    },
+    {
+      "id": "FARM_SEAL_GRAIN_CHUTE",
+      "theme": "farmer",
+      "rarity": 1.0
+    },
+    {
+      "id": "SHIP_SEAL_FALSE_AIRLOCK",
+      "theme": "alien",
+      "rarity": 1.0
+    },
+    {
+      "id": "SHIP_SEAL_BULKHEAD",
+      "theme": "alien",
+      "rarity": 1.0
+    }
+  ]
+}

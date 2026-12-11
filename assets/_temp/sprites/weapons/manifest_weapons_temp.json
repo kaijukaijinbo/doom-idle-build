@@ -1,0 +1,94 @@
+{
+  "assets": [
+    {
+      "file": "FARM_RABBIT_FIREARM_fidle.png",
+      "id": "FARM_RABBIT_FIREARM",
+      "frame": "idle",
+      "category": "weapon_overlay",
+      "canvas": [
+        192,
+        120
+      ],
+      "anchor_screen": [
+        64,
+        80
+      ],
+      "temp": true
+    },
+    {
+      "file": "FARM_RABBIT_FIREARM_fswayA.png",
+      "id": "FARM_RABBIT_FIREARM",
+      "frame": "swayA",
+      "category": "weapon_overlay",
+      "canvas": [
+        192,
+        120
+      ],
+      "anchor_screen": [
+        64,
+        80
+      ],
+      "temp": true
+    },
+    {
+      "file": "FARM_RABBIT_FIREARM_fswayB.png",
+      "id": "FARM_RABBIT_FIREARM",
+      "frame": "swayB",
+      "category": "weapon_overlay",
+      "canvas": [
+        192,
+        120
+      ],
+      "anchor_screen": [
+        64,
+        80
+      ],
+      "temp": true
+    },
+    {
+      "file": "SHIP_XENO_CARBINE_fidle.png",
+      "id": "SHIP_XENO_CARBINE",
+      "frame": "idle",
+      "category": "weapon_overlay",
+      "canvas": [
+        192,
+        120
+      ],
+      "anchor_screen": [
+        64,
+        80
+      ],
+      "temp": true
+    },
+    {
+      "file": "SHIP_XENO_CARBINE_fswayA.png",
+      "id": "SHIP_XENO_CARBINE",
+      "frame": "swayA",
+      "category": "weapon_overlay",
+      "canvas": [
+        192,
+        120
+      ],
+      "anchor_screen": [
+        64,
+        80
+      ],
+      "temp": true
+    },
+    {
+      "file": "SHIP_XENO_CARBINE_fswayB.png",
+      "id": "SHIP_XENO_CARBINE",
+      "frame": "swayB",
+      "category": "weapon_overlay",
+      "canvas": [
+        192,
+        120
+      ],
+      "anchor_screen": [
+        64,
+        80
+      ],
+      "temp": true
+    }
+  ]
+}

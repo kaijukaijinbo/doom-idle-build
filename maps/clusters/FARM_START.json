@@ -1,0 +1,59 @@
+{
+  "family": "FARM_START",
+  "theme": "farmer",
+  "rarity": 1.0,
+  "room_width_class": 256,
+  "is_start": true,
+  "variants": [
+    {
+      "id": "FARM_START_A1",
+      "variant_type": "route",
+      "room_archetype": "working_farm",
+      "ports": {
+        "NORTH": {
+          "type": "corridor",
+          "width": 128,
+          "floor": 0,
+          "ceiling": 224,
+          "stair_ok": false
+        },
+        "SOUTH": {
+          "type": "corridor",
+          "width": 128,
+          "floor": 0,
+          "ceiling": 224,
+          "stair_ok": false
+        }
+      },
+      "route_spine": [
+        {
+          "id": "enter",
+          "pos": [
+            192,
+            192
+          ],
+          "type": "room"
+        },
+        {
+          "id": "exit_0",
+          "pos": [
+            192,
+            384
+          ],
+          "type": "room",
+          "port": "NORTH"
+        },
+        {
+          "id": "exit_1",
+          "pos": [
+            192,
+            0
+          ],
+          "type": "room",
+          "port": "SOUTH"
+        }
+      ],
+      "anchors": {}
+    }
+  ]
+}

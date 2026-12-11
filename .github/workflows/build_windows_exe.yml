@@ -1,0 +1,50 @@
+name: build_windows_exe
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: windows-latest
+    timeout-minutes: 30
+    env:
+      PYTHONIOENCODING: utf-8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt pyinstaller
+      - name: Build with PyInstaller
+        run: pyinstaller build.spec --noconfirm --clean
+      - name: Assemble release folder
+        shell: pwsh
+        run: |
+          $rel = "release/DOOM_IDLE_Windows_v1.0.0"
+          New-Item -ItemType Directory -Force -Path "$rel/bin" | Out-Null
+          New-Item -ItemType Directory -Force -Path "$rel/.log" | Out-Null
+          Copy-Item "dist/DOOM_IDLE.exe" -Destination "$rel/bin/DOOM_IDLE.exe"
+          Copy-Item "Launch.vbs"     -Destination "$rel/Launch.vbs"
+          Copy-Item "VERSION.txt"    -Destination "$rel/VERSION.txt"
+          Copy-Item "manifest.json"  -Destination "$rel/manifest.json"
+          Copy-Item "README.md"      -Destination "$rel/README.txt"
+          if (Test-Path "licenses") {
+            Copy-Item -Recurse -Force "licenses" -Destination "$rel/licenses"
+          } else {
+            Write-Warning "licenses/ is missing from the repo -- shipping without it instead of failing the build."
+            New-Item -ItemType Directory -Force -Path "$rel/licenses" | Out-Null
+          }
+          New-Item -ItemType File -Force -Path "$rel/.log/.keep" | Out-Null
+      - name: Zip release
+        shell: pwsh
+        run: |
+          Compress-Archive -Path "release/DOOM_IDLE_Windows_v1.0.0/*" `
+                           -DestinationPath "DOOM_IDLE_Windows_v1.0.0.zip"
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: DOOM_IDLE_Windows_v1.0.0
+          path: DOOM_IDLE_Windows_v1.0.0.zip

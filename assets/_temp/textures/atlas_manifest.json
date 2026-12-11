@@ -1,0 +1,180 @@
+{
+  "pages": [
+    {
+      "file": "atlas_textures_0.png",
+      "width": 1822,
+      "height": 132,
+      "sprite_count": 14
+    }
+  ],
+  "sprites": {
+    "FARM_WALL_BARN_WOOD_A.png": {
+      "atlas_file": "atlas_textures_0.png",
+      "page": 0,
+      "x": 2,
+      "y": 2,
+      "w": 128,
+      "h": 128,
+      "u0": 0.001098,
+      "v0": 0.015152,
+      "u1": 0.07135,
+      "v1": 0.984848
+    },
+    "FARM_WALL_BARN_WOOD_B.png": {
+      "atlas_file": "atlas_textures_0.png",
+      "page": 0,
+      "x": 132,
+      "y": 2,
+      "w": 128,
+      "h": 128,
+      "u0": 0.072448,
+      "v0": 0.015152,
+      "u1": 0.1427,
+      "v1": 0.984848
+    },
+    "FARM_WALL_STONE_CELLAR.png": {
+      "atlas_file": "atlas_textures_0.png",
+      "page": 0,
+      "x": 262,
+      "y": 2,
+      "w": 128,
+      "h": 128,
+      "u0": 0.143798,
+      "v0": 0.015152,
+      "u1": 0.21405,
+      "v1": 0.984848
+    },
+    "FARM_FLOOR_PLANKS.png": {
+      "atlas_file": "atlas_textures_0.png",
+      "page": 0,
+      "x": 392,
+      "y": 2,
+      "w": 128,
+      "h": 128,
+      "u0": 0.215148,
+      "v0": 0.015152,
+      "u1": 0.285401,
+      "v1": 0.984848
+    },
+    "FARM_FLOOR_DIRT.png": {
+      "atlas_file": "atlas_textures_0.png",
+      "page": 0,
+      "x": 522,
+      "y": 2,
+      "w": 128,
+      "h": 128,
+      "u0": 0.286498,
+      "v0": 0.015152,
+      "u1": 0.356751,
+      "v1": 0.984848
+    },
+    "FARM_CEILING_BARN_BEAMS.png": {
+      "atlas_file": "atlas_textures_0.png",
+      "page": 0,
+      "x": 652,
+      "y": 2,
+      "w": 128,
+      "h": 128,
+      "u0": 0.357849,
+      "v0": 0.015152,
+      "u1": 0.428101,
+      "v1": 0.984848
+    },
+    "FARM_CEILING_STONE_LOW.png": {
+      "atlas_file": "atlas_textures_0.png",
+      "page": 0,
+      "x": 782,
+      "y": 2,
+      "w": 128,
+      "h": 128,
+      "u0": 0.429199,
+      "v0": 0.015152,
+      "u1": 0.499451,
+      "v1": 0.984848
+    },
+    "SHIP_WALL_BULKHEAD_A.png": {
+      "atlas_file": "atlas_textures_0.png",
+      "page": 0,
+      "x": 912,
+      "y": 2,
+      "w": 128,
+      "h": 128,
+      "u0": 0.500549,
+      "v0": 0.015152,
+      "u1": 0.570801,
+      "v1": 0.984848
+    },
+    "SHIP_WALL_BULKHEAD_B.png": {
+      "atlas_file": "atlas_textures_0.png",
+      "page": 0,
+      "x": 1042,
+      "y": 2,
+      "w": 128,
+      "h": 128,
+      "u0": 0.571899,
+      "v0": 0.015152,
+      "u1": 0.642151,
+      "v1": 0.984848
+    },
+    "SHIP_WALL_PANEL.png": {
+      "atlas_file": "atlas_textures_0.png",
+      "page": 0,
+      "x": 1172,
+      "y": 2,
+      "w": 128,
+      "h": 128,
+      "u0": 0.643249,
+      "v0": 0.015152,
+      "u1": 0.713502,
+      "v1": 0.984848
+    },
+    "SHIP_FLOOR_DECKPLATE.png": {
+      "atlas_file": "atlas_textures_0.png",
+      "page": 0,
+      "x": 1302,
+      "y": 2,
+      "w": 128,
+      "h": 128,
+      "u0": 0.714599,
+      "v0": 0.015152,
+      "u1": 0.784852,
+      "v1": 0.984848
+    },
+    "SHIP_FLOOR_GRATING.png": {
+      "atlas_file": "atlas_textures_0.png",
+      "page": 0,
+      "x": 1432,
+      "y": 2,
+      "w": 128,
+      "h": 128,
+      "u0": 0.78595,
+      "v0": 0.015152,
+      "u1": 0.856202,
+      "v1": 0.984848
+    },
+    "SHIP_CEILING_PANEL.png": {
+      "atlas_file": "atlas_textures_0.png",
+      "page": 0,
+      "x": 1562,
+      "y": 2,
+      "w": 128,
+      "h": 128,
+      "u0": 0.8573,
+      "v0": 0.015152,
+      "u1": 0.927552,
+      "v1": 0.984848
+    },
+    "SHIP_CEILING_PIPES.png": {
+      "atlas_file": "atlas_textures_0.png",
+      "page": 0,
+      "x": 1692,
+      "y": 2,
+      "w": 128,
+      "h": 128,
+      "u0": 0.92865,
+      "v0": 0.015152,
+      "u1": 0.998902,
+      "v1": 0.984848
+    }
+  }
+}

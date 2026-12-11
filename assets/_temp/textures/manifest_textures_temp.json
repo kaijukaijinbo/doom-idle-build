@@ -1,0 +1,186 @@
+{
+  "assets": [
+    {
+      "file": "FARM_WALL_BARN_WOOD_A.png",
+      "id": "FARM_WALL_BARN_WOOD_A",
+      "category": "texture",
+      "surface": "wall",
+      "theme": "farmer",
+      "canvas": [
+        128,
+        128
+      ],
+      "seamless": true,
+      "temp": true
+    },
+    {
+      "file": "FARM_WALL_BARN_WOOD_B.png",
+      "id": "FARM_WALL_BARN_WOOD_B",
+      "category": "texture",
+      "surface": "wall",
+      "theme": "farmer",
+      "canvas": [
+        128,
+        128
+      ],
+      "seamless": true,
+      "temp": true
+    },
+    {
+      "file": "FARM_WALL_STONE_CELLAR.png",
+      "id": "FARM_WALL_STONE_CELLAR",
+      "category": "texture",
+      "surface": "wall",
+      "theme": "farmer",
+      "canvas": [
+        128,
+        128
+      ],
+      "seamless": true,
+      "temp": true
+    },
+    {
+      "file": "FARM_FLOOR_PLANKS.png",
+      "id": "FARM_FLOOR_PLANKS",
+      "category": "texture",
+      "surface": "floor",
+      "theme": "farmer",
+      "canvas": [
+        128,
+        128
+      ],
+      "seamless": true,
+      "temp": true
+    },
+    {
+      "file": "FARM_FLOOR_DIRT.png",
+      "id": "FARM_FLOOR_DIRT",
+      "category": "texture",
+      "surface": "floor",
+      "theme": "farmer",
+      "canvas": [
+        128,
+        128
+      ],
+      "seamless": true,
+      "temp": true
+    },
+    {
+      "file": "FARM_CEILING_BARN_BEAMS.png",
+      "id": "FARM_CEILING_BARN_BEAMS",
+      "category": "texture",
+      "surface": "ceiling",
+      "theme": "farmer",
+      "canvas": [
+        128,
+        128
+      ],
+      "seamless": true,
+      "temp": true
+    },
+    {
+      "file": "FARM_CEILING_STONE_LOW.png",
+      "id": "FARM_CEILING_STONE_LOW",
+      "category": "texture",
+      "surface": "ceiling",
+      "theme": "farmer",
+      "canvas": [
+        128,
+        128
+      ],
+      "seamless": true,
+      "temp": true
+    },
+    {
+      "file": "SHIP_WALL_BULKHEAD_A.png",
+      "id": "SHIP_WALL_BULKHEAD_A",
+      "category": "texture",
+      "surface": "wall",
+      "theme": "alien",
+      "canvas": [
+        128,
+        128
+      ],
+      "seamless": true,
+      "temp": true
+    },
+    {
+      "file": "SHIP_WALL_BULKHEAD_B.png",
+      "id": "SHIP_WALL_BULKHEAD_B",
+      "category": "texture",
+      "surface": "wall",
+      "theme": "alien",
+      "canvas": [
+        128,
+        128
+      ],
+      "seamless": true,
+      "temp": true
+    },
+    {
+      "file": "SHIP_WALL_PANEL.png",
+      "id": "SHIP_WALL_PANEL",
+      "category": "texture",
+      "surface": "wall",
+      "theme": "alien",
+      "canvas": [
+        128,
+        128
+      ],
+      "seamless": true,
+      "temp": true
+    },
+    {
+      "file": "SHIP_FLOOR_DECKPLATE.png",
+      "id": "SHIP_FLOOR_DECKPLATE",
+      "category": "texture",
+      "surface": "floor",
+      "theme": "alien",
+      "canvas": [
+        128,
+        128
+      ],
+      "seamless": true,
+      "temp": true
+    },
+    {
+      "file": "SHIP_FLOOR_GRATING.png",
+      "id": "SHIP_FLOOR_GRATING",
+      "category": "texture",
+      "surface": "floor",
+      "theme": "alien",
+      "canvas": [
+        128,
+        128
+      ],
+      "seamless": true,
+      "temp": true
+    },
+    {
+      "file": "SHIP_CEILING_PANEL.png",
+      "id": "SHIP_CEILING_PANEL",
+      "category": "texture",
+      "surface": "ceiling",
+      "theme": "alien",
+      "canvas": [
+        128,
+        128
+      ],
+      "seamless": true,
+      "temp": true
+    },
+    {
+      "file": "SHIP_CEILING_PIPES.png",
+      "id": "SHIP_CEILING_PIPES",
+      "category": "texture",
+      "surface": "ceiling",
+      "theme": "alien",
+      "canvas": [
+        128,
+        128
+      ],
+      "seamless": true,
+      "temp": true
+    }
+  ]
+}

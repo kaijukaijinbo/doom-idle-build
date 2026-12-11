@@ -1,0 +1,148 @@
+{
+  "assets": [
+    {
+      "file": "BARREL_CLEAN.png",
+      "id": "BARREL_CLEAN",
+      "category": "prop",
+      "theme": "farmer",
+      "canvas": [
+        256,
+        256
+      ],
+      "stained": false,
+      "temp": false
+    },
+    {
+      "file": "BARREL_BLOODIED.png",
+      "id": "BARREL_BLOODIED",
+      "category": "prop",
+      "theme": "farmer",
+      "canvas": [
+        256,
+        256
+      ],
+      "stained": true,
+      "temp": false
+    },
+    {
+      "file": "CRATE_CLEAN.png",
+      "id": "CRATE_CLEAN",
+      "category": "prop",
+      "theme": "farmer",
+      "canvas": [
+        256,
+        256
+      ],
+      "stained": false,
+      "temp": false
+    },
+    {
+      "file": "CRATE_BLOODIED.png",
+      "id": "CRATE_BLOODIED",
+      "category": "prop",
+      "theme": "farmer",
+      "canvas": [
+        256,
+        256
+      ],
+      "stained": true,
+      "temp": false
+    },
+    {
+      "file": "PALLET_CLEAN.png",
+      "id": "PALLET_CLEAN",
+      "category": "prop",
+      "theme": "farmer",
+      "canvas": [
+        256,
+        256
+      ],
+      "stained": false,
+      "temp": false
+    },
+    {
+      "file": "PALLET_BLOODIED.png",
+      "id": "PALLET_BLOODIED",
+      "category": "prop",
+      "theme": "farmer",
+      "canvas": [
+        256,
+        256
+      ],
+      "stained": true,
+      "temp": false
+    },
+    {
+      "file": "CABLE_REEL_CLEAN.png",
+      "id": "CABLE_REEL_CLEAN",
+      "category": "prop",
+      "theme": "alien",
+      "canvas": [
+        256,
+        256
+      ],
+      "stained": false,
+      "temp": false
+    },
+    {
+      "file": "CABLE_REEL_GOOED.png",
+      "id": "CABLE_REEL_GOOED",
+      "category": "prop",
+      "theme": "alien",
+      "canvas": [
+        256,
+        256
+      ],
+      "stained": true,
+      "temp": false
+    },
+    {
+      "file": "OXYGEN_TANK_CLEAN.png",
+      "id": "OXYGEN_TANK_CLEAN",
+      "category": "prop",
+      "theme": "alien",
+      "canvas": [
+        256,
+        256
+      ],
+      "stained": false,
+      "temp": false
+    },
+    {
+      "file": "OXYGEN_TANK_GOOED.png",
+      "id": "OXYGEN_TANK_GOOED",
+      "category": "prop",
+      "theme": "alien",
+      "canvas": [
+        256,
+        256
+      ],
+      "stained": true,
+      "temp": false
+    },
+    {
+      "file": "HAZARD_DRUM_CLEAN.png",
+      "id": "HAZARD_DRUM_CLEAN",
+      "category": "prop",
+      "theme": "alien",
+      "canvas": [
+        256,
+        256
+      ],
+      "stained": false,
+      "temp": false
+    },
+    {
+      "file": "HAZARD_DRUM_GOOED.png",
+      "id": "HAZARD_DRUM_GOOED",
+      "category": "prop",
+      "theme": "alien",
+      "canvas": [
+        256,
+        256
+      ],
+      "stained": true,
+      "temp": false
+    }
+  ]
+}

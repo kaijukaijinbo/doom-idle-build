@@ -1,0 +1,2669 @@
+{
+  "theme": "alien",
+  "seed": 6,
+  "start_id": "SHIP_START_A1#0",
+  "rooms": {
+    "SHIP_START_A1#0": {
+      "instance_id": "SHIP_START_A1#0",
+      "family": "SHIP_START",
+      "variant_id": "SHIP_START_A1",
+      "theme": "alien",
+      "grid_pos": [
+        0,
+        0
+      ],
+      "room_width_class": 256,
+      "room_archetype": "clean_command",
+      "ports": {
+        "NORTH": {
+          "type": "corridor",
+          "width": 192,
+          "floor": 0,
+          "ceiling": 256,
+          "stair_ok": false,
+          "connected_to": {
+            "room": "SHIP_HANGAR_A2#1",
+            "port": "SOUTH"
+          },
+          "sealed": null
+        },
+        "SOUTH": {
+          "type": "corridor",
+          "width": 192,
+          "floor": 0,
+          "ceiling": 256,
+          "stair_ok": false,
+          "connected_to": {
+            "room": "SHIP_REACTOR_HALL_A1#3",
+            "port": "NORTH"
+          },
+          "sealed": null
+        }
+      },
+      "route_spine": [
+        {
+          "id": "enter",
+          "pos": [
+            192,
+            192
+          ],
+          "type": "room"
+        },
+        {
+          "id": "exit_0",
+          "pos": [
+            192,
+            384
+          ],
+          "type": "room",
+          "port": "NORTH"
+        },
+        {
+          "id": "exit_1",
+          "pos": [
+            192,
+            0
+          ],
+          "type": "room",
+          "port": "SOUTH"
+        }
+      ],
+      "anchors": {},
+      "anchors_resolved": {},
+      "is_start": true
+    },
+    "SHIP_HANGAR_A2#1": {
+      "instance_id": "SHIP_HANGAR_A2#1",
+      "family": "SHIP_HANGAR",
+      "variant_id": "SHIP_HANGAR_A2",
+      "theme": "alien",
+      "grid_pos": [
+        0,
+        1
+      ],
+      "room_width_class": 384,
+      "room_archetype": "operational",
+      "ports": {
+        "SOUTH": {
+          "type": "open",
+          "width": 256,
+          "floor": 0,
+          "ceiling": 320,
+          "stair_ok": false,
+          "connected_to": {
+            "room": "SHIP_START_A1#0",
+            "port": "NORTH"
+          },
+          "sealed": null
+        },
+        "NORTH": {
+          "type": "open",
+          "width": 256,
+          "floor": 0,
+          "ceiling": 320,
+          "stair_ok": false,
+          "connected_to": {
+            "room": "SHIP_BRIDGE_A1#2",
+            "port": "SOUTH"
+          },
+          "sealed": null
+        },
+        "EAST": {
+          "type": "corridor",
+          "width": 192,
+          "floor": 0,
+          "ceiling": 256,
+          "stair_ok": false,
+          "door": {
+            "closed": true,
+            "activation_radius": 72,
+            "hold_open_ticks": 60
+          },
+          "connected_to": {
+            "room": "SHIP_REACTOR_HALL_A1#6",
+            "port": "WEST"
+          },
+          "sealed": null
+        }
+      },
+      "route_spine": [
+        {
+          "id": "enter",
+          "pos": [
+            192,
+            0
+          ],
+          "type": "room"
+        },
+        {
+          "id": "turn_1",
+          "pos": [
+            252,
+            232
+          ],
+          "type": "turn_right",
+          "ease": 0.5
+        },
+        {
+          "id": "look_1",
+          "pos": [
+            292,
+            192
+          ],
+          "type": "look_point",
+          "target": "FEATURE"
+        },
+        {
+          "id": "turn_2",
+          "pos": [
+            152,
+            132
+          ],
+          "type": "turn_left",
+          "ease": 0.5
+        },
+        {
+          "id": "exit_0",
+          "pos": [
+            192,
+            384
+          ],
+          "type": "room",
+          "port": "NORTH"
+        },
+        {
+          "id": "exit_1",
+          "pos": [
+            384,
+            192
+          ],
+          "type": "room",
+          "port": "EAST"
+        }
+      ],
+      "anchors": {
+        "WALL_01": {
+          "candidates": [
+            "WARNING_BEACON_WORKING"
+          ],
+          "requires_all": [
+            "place:wall"
+          ],
+          "pos": [
+            40,
+            344
+          ]
+        },
+        "FLOOR_PROP_01": {
+          "candidates": [
+            "CARGO_CRATE_CLEAN",
+            "HAZARD_DRUM_CLEAN"
+          ],
+          "pos": [
+            344,
+            40
+          ]
+        },
+        "LIGHT_01": {
+          "candidates": [
+            "LUMINAIRE_WORKING"
+          ],
+          "pos": [
+            40,
+            40
+          ]
+        },
+        "DECAL_01": {
+          "candidates": [
+            "WARNING_PLACARD_DECAL"
+          ],
+          "requires_all": [
+            "place:decal"
+          ],
+          "pos": [
+            40,
+            192
+          ]
+        },
+        "UTILITY_01": {
+          "candidates": [
+            "OXYGEN_TANK_CLEAN"
+          ],
+          "pos": [
+            364,
+            132
+          ]
+        },
+        "ENEMY_01": {
+          "candidates": [
+            "SHIP_SPINDLE",
+            "SHIP_ENVOY",
+            "SHIP_MAW"
+          ],
+          "min_room_width": 192,
+          "pos": [
+            344,
+            344
+          ]
+        }
+      },
+      "anchors_resolved": {
+        "WALL_01": "WARNING_BEACON_WORKING",
+        "FLOOR_PROP_01": "CARGO_CRATE_CLEAN",
+        "LIGHT_01": "LUMINAIRE_WORKING",
+        "DECAL_01": "WARNING_PLACARD_DECAL",
+        "UTILITY_01": "OXYGEN_TANK_CLEAN",
+        "ENEMY_01": "SHIP_ENVOY"
+      }
+    },
+    "SHIP_BRIDGE_A1#2": {
+      "instance_id": "SHIP_BRIDGE_A1#2",
+      "family": "SHIP_BRIDGE",
+      "variant_id": "SHIP_BRIDGE_A1",
+      "theme": "alien",
+      "grid_pos": [
+        0,
+        2
+      ],
+      "room_width_class": 320,
+      "room_archetype": "clean_command",
+      "ports": {
+        "SOUTH": {
+          "type": "corridor",
+          "width": 192,
+          "floor": 0,
+          "ceiling": 288,
+          "stair_ok": false,
+          "connected_to": {
+            "room": "SHIP_HANGAR_A2#1",
+            "port": "NORTH"
+          },
+          "sealed": null
+        },
+        "NORTH": {
+          "type": "open",
+          "width": 256,
+          "floor": 0,
+          "ceiling": 288,
+          "stair_ok": false,
+          "connected_to": {
+            "room": "SHIP_REACTOR_HALL_A1#15",
+            "port": "SOUTH"
+          },
+          "sealed": null
+        }
+      },
+      "route_spine": [
+        {
+          "id": "enter",
+          "pos": [
+            192,
+            0
+          ],
+          "type": "room"
+        },
+        {
+          "id": "turn_1",
+          "pos": [
+            132,
+            152
+          ],
+          "type": "turn_left",
+          "ease": 0.4
+        },
+        {
+          "id": "look_1",
+          "pos": [
+            92,
+            192
+          ],
+          "type": "look_point",
+          "target": "FEATURE"
+        },
+        {
+          "id": "turn_2",
+          "pos": [
+            232,
+            252
+          ],
+          "type": "turn_right",
+          "ease": 0.6
+        },
+        {
+          "id": "exit_0",
+          "pos": [
+            192,
+            384
+          ],
+          "type": "room",
+          "port": "NORTH"
+        }
+      ],
+      "anchors": {
+        "WALL_01": {
+          "candidates": [
+            "WARNING_BEACON_WORKING"
+          ],
+          "requires_all": [
+            "place:wall"
+          ],
+          "pos": [
+            40,
+            344
+          ]
+        },
+        "FLOOR_PROP_01": {
+          "candidates": [
+            "CABLE_REEL_CLEAN"
+          ],
+          "pos": [
+            344,
+            40
+          ]
+        },
+        "LIGHT_01": {
+          "candidates": [
+            "LUMINAIRE_WORKING"
+          ],
+          "pos": [
+            40,
+            40
+          ]
+        },
+        "DECAL_01": {
+          "candidates": [
+            "WARNING_PLACARD_DECAL"
+          ],
+          "requires_all": [
+            "place:decal"
+          ],
+          "pos": [
+            40,
+            192
+          ]
+        },
+        "UTILITY_01": {
+          "candidates": [
+            "HOLO_TERMINAL_CLEAN"
+          ],
+          "pos": [
+            364,
+            132
+          ]
+        },
+        "ENEMY_01": {
+          "candidates": [
+            "SHIP_SPINDLE",
+            "SHIP_ENVOY",
+            "SHIP_MAW"
+          ],
+          "min_room_width": 192,
+          "pos": [
+            344,
+            344
+          ]
+        }
+      },
+      "anchors_resolved": {
+        "WALL_01": "WARNING_BEACON_WORKING",
+        "FLOOR_PROP_01": "CABLE_REEL_CLEAN",
+        "LIGHT_01": "LUMINAIRE_WORKING",
+        "DECAL_01": "WARNING_PLACARD_DECAL",
+        "UTILITY_01": "HOLO_TERMINAL_CLEAN",
+        "ENEMY_01": "SHIP_ENVOY"
+      }
+    },
+    "SHIP_REACTOR_HALL_A1#3": {
+      "instance_id": "SHIP_REACTOR_HALL_A1#3",
+      "family": "SHIP_REACTOR_HALL",
+      "variant_id": "SHIP_REACTOR_HALL_A1",
+      "theme": "alien",
+      "grid_pos": [
+        0,
+        -1
+      ],
+      "room_width_class": 288,
+      "room_archetype": "operational",
+      "ports": {
+        "SOUTH": {
+          "type": "corridor",
+          "width": 192,
+          "floor": 0,
+          "ceiling": 256,
+          "stair_ok": false,
+          "connected_to": {
+            "room": "SHIP_CRYO_LAB_A1#5",
+            "port": "NORTH"
+          },
+          "sealed": null
+        },
+        "NORTH": {
+          "type": "corridor",
+          "width": 192,
+          "floor": 0,
+          "ceiling": 256,
+          "stair_ok": false,
+          "connected_to": {
+            "room": "SHIP_START_A1#0",
+            "port": "SOUTH"
+          },
+          "sealed": null
+        },
+        "WEST": {
+          "type": "corridor",
+          "width": 128,
+          "floor": 0,
+          "ceiling": 224,
+          "stair_ok": false,
+          "connected_to": {
+            "room": "SHIP_MAINTENANCE_BAY_B1#4",
+            "port": "EAST"
+          },
+          "sealed": null
+        }
+      },
+      "route_spine": [
+        {
+          "id": "enter",
+          "pos": [
+            192,
+            0
+          ],
+          "type": "room"
+        },
+        {
+          "id": "turn_1",
+          "pos": [
+            132,
+            152
+          ],
+          "type": "turn_left",
+          "ease": 0.4
+        },
+        {
+          "id": "look_1",
+          "pos": [
+            92,
+            192
+          ],
+          "type": "look_point",
+          "target": "FEATURE"
+        },
+        {
+          "id": "turn_2",
+          "pos": [
+            232,
+            252
+          ],
+          "type": "turn_right",
+          "ease": 0.6
+        },
+        {
+          "id": "exit_0",
+          "pos": [
+            192,
+            384
+          ],
+          "type": "room",
+          "port": "NORTH"
+        },
+        {
+          "id": "exit_1",
+          "pos": [
+            0,
+            192
+          ],
+          "type": "room",
+          "port": "WEST"
+        }
+      ],
+      "anchors": {
+        "WALL_01": {
+          "candidates": [
+            "WALL_VENT_CLEAN"
+          ],
+          "requires_all": [
+            "place:decal"
+          ],
+          "pos": [
+            40,
+            344
+          ]
+        },
+        "FLOOR_PROP_01": {
+          "candidates": [
+            "HAZARD_DRUM_CLEAN",
+            "WASTE_BAG_CLEAN"
+          ],
+          "pos": [
+            344,
+            40
+          ]
+        },
+        "LIGHT_01": {
+          "candidates": [
+            "LUMINAIRE_WORKING"
+          ],
+          "pos": [
+            40,
+            40
+          ]
+        },
+        "DECAL_01": {
+          "candidates": [
+            "DECK_GRATE_CLEAN"
+          ],
+          "requires_all": [
+            "place:decal"
+          ],
+          "pos": [
+            40,
+            192
+          ]
+        },
+        "UTILITY_01": {
+          "candidates": [
+            "REACTOR_CONSOLE_CLEAN"
+          ],
+          "pos": [
+            364,
+            132
+          ]
+        },
+        "ENEMY_01": {
+          "candidates": [
+            "SHIP_SPINDLE",
+            "SHIP_ENVOY",
+            "SHIP_MAW"
+          ],
+          "min_room_width": 192,
+          "pos": [
+            344,
+            344
+          ]
+        }
+      },
+      "anchors_resolved": {
+        "WALL_01": "WALL_VENT_CLEAN",
+        "FLOOR_PROP_01": "HAZARD_DRUM_CLEAN",
+        "LIGHT_01": "LUMINAIRE_WORKING",
+        "DECAL_01": "DECK_GRATE_CLEAN",
+        "UTILITY_01": "REACTOR_CONSOLE_CLEAN",
+        "ENEMY_01": "SHIP_MAW"
+      }
+    },
+    "SHIP_MAINTENANCE_BAY_B1#4": {
+      "instance_id": "SHIP_MAINTENANCE_BAY_B1#4",
+      "family": "SHIP_MAINTENANCE_BAY",
+      "variant_id": "SHIP_MAINTENANCE_BAY_B1",
+      "theme": "alien",
+      "grid_pos": [
+        -1,
+        -1
+      ],
+      "room_width_class": 224,
+      "room_archetype": "overrun",
+      "ports": {
+        "SOUTH": {
+          "type": "corridor",
+          "width": 96,
+          "floor": -24,
+          "ceiling": 176,
+          "stair_ok": true,
+          "connected_to": {
+            "room": "SHIP_HANGAR_A2#7",
+            "port": "NORTH"
+          },
+          "sealed": null
+        },
+        "EAST": {
+          "type": "corridor",
+          "width": 96,
+          "floor": -24,
+          "ceiling": 176,
+          "stair_ok": true,
+          "connected_to": {
+            "room": "SHIP_REACTOR_HALL_A1#3",
+            "port": "WEST"
+          },
+          "sealed": null
+        }
+      },
+      "route_spine": [
+        {
+          "id": "enter",
+          "pos": [
+            192,
+            0
+          ],
+          "type": "room"
+        },
+        {
+          "id": "turn_1",
+          "pos": [
+            132,
+            152
+          ],
+          "type": "turn_left",
+          "ease": 0.4
+        },
+        {
+          "id": "look_1",
+          "pos": [
+            92,
+            192
+          ],
+          "type": "look_point",
+          "target": "FEATURE"
+        },
+        {
+          "id": "turn_2",
+          "pos": [
+            232,
+            252
+          ],
+          "type": "turn_right",
+          "ease": 0.6
+        },
+        {
+          "id": "exit_0",
+          "pos": [
+            384,
+            192
+          ],
+          "type": "room",
+          "port": "EAST"
+        }
+      ],
+      "anchors": {
+        "WALL_01": {
+          "candidates": [
+            "WALL_VENT_GOOED"
+          ],
+          "requires_all": [
+            "place:decal"
+          ],
+          "pos": [
+            40,
+            344
+          ]
+        },
+        "FLOOR_PROP_01": {
+          "candidates": [
+            "CABLE_REEL_GOOED",
+            "WASTE_BAG_GOOED"
+          ],
+          "pos": [
+            344,
+            40
+          ]
+        },
+        "LIGHT_01": {
+          "candidates": [
+            "LUMINAIRE_WORKING"
+          ],
+          "pos": [
+            40,
+            40
+          ]
+        },
+        "DECAL_01": {
+          "candidates": [
+            "DECK_GRATE_CLEAN"
+          ],
+          "requires_all": [
+            "place:decal"
+          ],
+          "pos": [
+            40,
+            192
+          ]
+        },
+        "UTILITY_01": {
+          "candidates": [
+            "MAINTENANCE_BENCH_CLEAN"
+          ],
+          "pos": [
+            364,
+            132
+          ]
+        },
+        "ENEMY_01": {
+          "candidates": [
+            "SHIP_SPINDLE",
+            "SHIP_ENVOY"
+          ],
+          "min_room_width": 192,
+          "pos": [
+            344,
+            344
+          ]
+        }
+      },
+      "anchors_resolved": {
+        "WALL_01": "WALL_VENT_GOOED",
+        "FLOOR_PROP_01": "WASTE_BAG_GOOED",
+        "LIGHT_01": "LUMINAIRE_WORKING",
+        "DECAL_01": "DECK_GRATE_CLEAN",
+        "UTILITY_01": "MAINTENANCE_BENCH_CLEAN",
+        "ENEMY_01": "SHIP_SPINDLE"
+      }
+    },
+    "SHIP_CRYO_LAB_A1#5": {
+      "instance_id": "SHIP_CRYO_LAB_A1#5",
+      "family": "SHIP_CRYO_LAB",
+      "variant_id": "SHIP_CRYO_LAB_A1",
+      "theme": "alien",
+      "grid_pos": [
+        0,
+        -2
+      ],
+      "room_width_class": 256,
+      "room_archetype": "operational",
+      "ports": {
+        "SOUTH": {
+          "type": "corridor",
+          "width": 128,
+          "floor": 0,
+          "ceiling": 224,
+          "stair_ok": false,
+          "connected_to": {
+            "room": "SHIP_BRIDGE_B1#9",
+            "port": "NORTH"
+          },
+          "sealed": null
+        },
+        "NORTH": {
+          "type": "corridor",
+          "width": 128,
+          "floor": 0,
+          "ceiling": 224,
+          "stair_ok": false,
+          "connected_to": {
+            "room": "SHIP_REACTOR_HALL_A1#3",
+            "port": "SOUTH"
+          },
+          "sealed": null
+        }
+      },
+      "route_spine": [
+        {
+          "id": "enter",
+          "pos": [
+            192,
+            0
+          ],
+          "type": "room"
+        },
+        {
+          "id": "turn_1",
+          "pos": [
+            132,
+            152
+          ],
+          "type": "turn_left",
+          "ease": 0.4
+        },
+        {
+          "id": "look_1",
+          "pos": [
+            92,
+            192
+          ],
+          "type": "look_point",
+          "target": "FEATURE"
+        },
+        {
+          "id": "turn_2",
+          "pos": [
+            232,
+            252
+          ],
+          "type": "turn_right",
+          "ease": 0.6
+        },
+        {
+          "id": "exit_0",
+          "pos": [
+            192,
+            384
+          ],
+          "type": "room",
+          "port": "NORTH"
+        }
+      ],
+      "anchors": {
+        "WALL_01": {
+          "candidates": [
+            "WARNING_BEACON_WORKING"
+          ],
+          "requires_all": [
+            "place:wall"
+          ],
+          "pos": [
+            40,
+            344
+          ]
+        },
+        "FLOOR_PROP_01": {
+          "candidates": [
+            "SPECIMEN_CANISTER_CLEAN",
+            "BIO_SAMPLE_CLEAN"
+          ],
+          "pos": [
+            344,
+            40
+          ]
+        },
+        "LIGHT_01": {
+          "candidates": [
+            "LUMINAIRE_WORKING"
+          ],
+          "pos": [
+            40,
+            40
+          ]
+        },
+        "DECAL_01": {
+          "candidates": [
+            "WARNING_PLACARD_DECAL"
+          ],
+          "requires_all": [
+            "place:decal"
+          ],
+          "pos": [
+            40,
+            192
+          ]
+        },
+        "UTILITY_01": {
+          "candidates": [
+            "CRYO_POD_INTACT"
+          ],
+          "pos": [
+            364,
+            132
+          ]
+        },
+        "ENEMY_01": {
+          "candidates": [
+            "SHIP_SPINDLE",
+            "SHIP_ENVOY"
+          ],
+          "min_room_width": 192,
+          "pos": [
+            344,
+            344
+          ]
+        }
+      },
+      "anchors_resolved": {
+        "WALL_01": "WARNING_BEACON_WORKING",
+        "FLOOR_PROP_01": "SPECIMEN_CANISTER_CLEAN",
+        "LIGHT_01": "LUMINAIRE_WORKING",
+        "DECAL_01": "WARNING_PLACARD_DECAL",
+        "UTILITY_01": "CRYO_POD_INTACT",
+        "ENEMY_01": "SHIP_SPINDLE"
+      }
+    },
+    "SHIP_REACTOR_HALL_A1#6": {
+      "instance_id": "SHIP_REACTOR_HALL_A1#6",
+      "family": "SHIP_REACTOR_HALL",
+      "variant_id": "SHIP_REACTOR_HALL_A1",
+      "theme": "alien",
+      "grid_pos": [
+        1,
+        1
+      ],
+      "room_width_class": 288,
+      "room_archetype": "operational",
+      "ports": {
+        "SOUTH": {
+          "type": "corridor",
+          "width": 192,
+          "floor": 0,
+          "ceiling": 256,
+          "stair_ok": false,
+          "connected_to": {
+            "room": "SHIP_CRYO_LAB_A1#13",
+            "port": "NORTH"
+          },
+          "sealed": null
+        },
+        "NORTH": {
+          "type": "corridor",
+          "width": 192,
+          "floor": 0,
+          "ceiling": 256,
+          "stair_ok": false,
+          "connected_to": {
+            "room": "SHIP_MAINTENANCE_BAY_B1#8",
+            "port": "SOUTH"
+          },
+          "sealed": null
+        },
+        "WEST": {
+          "type": "corridor",
+          "width": 128,
+          "floor": 0,
+          "ceiling": 224,
+          "stair_ok": false,
+          "connected_to": {
+            "room": "SHIP_HANGAR_A2#1",
+            "port": "EAST"
+          },
+          "sealed": null
+        }
+      },
+      "route_spine": [
+        {
+          "id": "enter",
+          "pos": [
+            192,
+            0
+          ],
+          "type": "room"
+        },
+        {
+          "id": "turn_1",
+          "pos": [
+            132,
+            152
+          ],
+          "type": "turn_left",
+          "ease": 0.4
+        },
+        {
+          "id": "look_1",
+          "pos": [
+            92,
+            192
+          ],
+          "type": "look_point",
+          "target": "FEATURE"
+        },
+        {
+          "id": "turn_2",
+          "pos": [
+            232,
+            252
+          ],
+          "type": "turn_right",
+          "ease": 0.6
+        },
+        {
+          "id": "exit_0",
+          "pos": [
+            192,
+            384
+          ],
+          "type": "room",
+          "port": "NORTH"
+        },
+        {
+          "id": "exit_1",
+          "pos": [
+            0,
+            192
+          ],
+          "type": "room",
+          "port": "WEST"
+        }
+      ],
+      "anchors": {
+        "WALL_01": {
+          "candidates": [
+            "WALL_VENT_CLEAN"
+          ],
+          "requires_all": [
+            "place:decal"
+          ],
+          "pos": [
+            40,
+            344
+          ]
+        },
+        "FLOOR_PROP_01": {
+          "candidates": [
+            "HAZARD_DRUM_CLEAN",
+            "WASTE_BAG_CLEAN"
+          ],
+          "pos": [
+            344,
+            40
+          ]
+        },
+        "LIGHT_01": {
+          "candidates": [
+            "LUMINAIRE_WORKING"
+          ],
+          "pos": [
+            40,
+            40
+          ]
+        },
+        "DECAL_01": {
+          "candidates": [
+            "DECK_GRATE_CLEAN"
+          ],
+          "requires_all": [
+            "place:decal"
+          ],
+          "pos": [
+            40,
+            192
+          ]
+        },
+        "UTILITY_01": {
+          "candidates": [
+            "REACTOR_CONSOLE_CLEAN"
+          ],
+          "pos": [
+            364,
+            132
+          ]
+        },
+        "ENEMY_01": {
+          "candidates": [
+            "SHIP_SPINDLE",
+            "SHIP_ENVOY",
+            "SHIP_MAW"
+          ],
+          "min_room_width": 192,
+          "pos": [
+            344,
+            344
+          ]
+        }
+      },
+      "anchors_resolved": {
+        "WALL_01": "WALL_VENT_CLEAN",
+        "FLOOR_PROP_01": "WASTE_BAG_CLEAN",
+        "LIGHT_01": "LUMINAIRE_WORKING",
+        "DECAL_01": "DECK_GRATE_CLEAN",
+        "UTILITY_01": "REACTOR_CONSOLE_CLEAN",
+        "ENEMY_01": "SHIP_ENVOY"
+      }
+    },
+    "SHIP_HANGAR_A2#7": {
+      "instance_id": "SHIP_HANGAR_A2#7",
+      "family": "SHIP_HANGAR",
+      "variant_id": "SHIP_HANGAR_A2",
+      "theme": "alien",
+      "grid_pos": [
+        -1,
+        -2
+      ],
+      "room_width_class": 384,
+      "room_archetype": "operational",
+      "ports": {
+        "SOUTH": {
+          "type": "open",
+          "width": 256,
+          "floor": 0,
+          "ceiling": 320,
+          "stair_ok": false,
+          "connected_to": {
+            "room": "SHIP_REACTOR_HALL_A1#10",
+            "port": "NORTH"
+          },
+          "sealed": null
+        },
+        "NORTH": {
+          "type": "open",
+          "width": 256,
+          "floor": 0,
+          "ceiling": 320,
+          "stair_ok": false,
+          "connected_to": {
+            "room": "SHIP_MAINTENANCE_BAY_B1#4",
+            "port": "SOUTH"
+          },
+          "sealed": null
+        },
+        "EAST": {
+          "type": "corridor",
+          "width": 192,
+          "floor": 0,
+          "ceiling": 256,
+          "stair_ok": false,
+          "door": {
+            "closed": true,
+            "activation_radius": 72,
+            "hold_open_ticks": 60
+          },
+          "connected_to": null,
+          "sealed": "SHIP_SEAL_BULKHEAD"
+        }
+      },
+      "route_spine": [
+        {
+          "id": "enter",
+          "pos": [
+            192,
+            0
+          ],
+          "type": "room"
+        },
+        {
+          "id": "turn_1",
+          "pos": [
+            252,
+            232
+          ],
+          "type": "turn_right",
+          "ease": 0.5
+        },
+        {
+          "id": "look_1",
+          "pos": [
+            292,
+            192
+          ],
+          "type": "look_point",
+          "target": "FEATURE"
+        },
+        {
+          "id": "turn_2",
+          "pos": [
+            152,
+            132
+          ],
+          "type": "turn_left",
+          "ease": 0.5
+        },
+        {
+          "id": "exit_0",
+          "pos": [
+            192,
+            384
+          ],
+          "type": "room",
+          "port": "NORTH"
+        },
+        {
+          "id": "exit_1",
+          "pos": [
+            384,
+            192
+          ],
+          "type": "room",
+          "port": "EAST"
+        }
+      ],
+      "anchors": {
+        "WALL_01": {
+          "candidates": [
+            "WARNING_BEACON_WORKING"
+          ],
+          "requires_all": [
+            "place:wall"
+          ],
+          "pos": [
+            40,
+            344
+          ]
+        },
+        "FLOOR_PROP_01": {
+          "candidates": [
+            "CARGO_CRATE_CLEAN",
+            "HAZARD_DRUM_CLEAN"
+          ],
+          "pos": [
+            344,
+            40
+          ]
+        },
+        "LIGHT_01": {
+          "candidates": [
+            "LUMINAIRE_WORKING"
+          ],
+          "pos": [
+            40,
+            40
+          ]
+        },
+        "DECAL_01": {
+          "candidates": [
+            "WARNING_PLACARD_DECAL"
+          ],
+          "requires_all": [
+            "place:decal"
+          ],
+          "pos": [
+            40,
+            192
+          ]
+        },
+        "UTILITY_01": {
+          "candidates": [
+            "OXYGEN_TANK_CLEAN"
+          ],
+          "pos": [
+            364,
+            132
+          ]
+        },
+        "ENEMY_01": {
+          "candidates": [
+            "SHIP_SPINDLE",
+            "SHIP_ENVOY",
+            "SHIP_MAW"
+          ],
+          "min_room_width": 192,
+          "pos": [
+            344,
+            344
+          ]
+        }
+      },
+      "anchors_resolved": {
+        "WALL_01": "WARNING_BEACON_WORKING",
+        "FLOOR_PROP_01": "HAZARD_DRUM_CLEAN",
+        "LIGHT_01": "LUMINAIRE_WORKING",
+        "DECAL_01": "WARNING_PLACARD_DECAL",
+        "UTILITY_01": "OXYGEN_TANK_CLEAN",
+        "ENEMY_01": "SHIP_MAW"
+      }
+    },
+    "SHIP_MAINTENANCE_BAY_B1#8": {
+      "instance_id": "SHIP_MAINTENANCE_BAY_B1#8",
+      "family": "SHIP_MAINTENANCE_BAY",
+      "variant_id": "SHIP_MAINTENANCE_BAY_B1",
+      "theme": "alien",
+      "grid_pos": [
+        1,
+        2
+      ],
+      "room_width_class": 224,
+      "room_archetype": "overrun",
+      "ports": {
+        "SOUTH": {
+          "type": "corridor",
+          "width": 96,
+          "floor": -24,
+          "ceiling": 176,
+          "stair_ok": true,
+          "connected_to": {
+            "room": "SHIP_REACTOR_HALL_A1#6",
+            "port": "NORTH"
+          },
+          "sealed": null
+        },
+        "EAST": {
+          "type": "corridor",
+          "width": 96,
+          "floor": -24,
+          "ceiling": 176,
+          "stair_ok": true,
+          "connected_to": {
+            "room": "SHIP_HANGAR_A1#11",
+            "port": "SOUTH"
+          },
+          "sealed": null
+        }
+      },
+      "route_spine": [
+        {
+          "id": "enter",
+          "pos": [
+            192,
+            0
+          ],
+          "type": "room"
+        },
+        {
+          "id": "turn_1",
+          "pos": [
+            132,
+            152
+          ],
+          "type": "turn_left",
+          "ease": 0.4
+        },
+        {
+          "id": "look_1",
+          "pos": [
+            92,
+            192
+          ],
+          "type": "look_point",
+          "target": "FEATURE"
+        },
+        {
+          "id": "turn_2",
+          "pos": [
+            232,
+            252
+          ],
+          "type": "turn_right",
+          "ease": 0.6
+        },
+        {
+          "id": "exit_0",
+          "pos": [
+            384,
+            192
+          ],
+          "type": "room",
+          "port": "EAST"
+        }
+      ],
+      "anchors": {
+        "WALL_01": {
+          "candidates": [
+            "WALL_VENT_GOOED"
+          ],
+          "requires_all": [
+            "place:decal"
+          ],
+          "pos": [
+            40,
+            344
+          ]
+        },
+        "FLOOR_PROP_01": {
+          "candidates": [
+            "CABLE_REEL_GOOED",
+            "WASTE_BAG_GOOED"
+          ],
+          "pos": [
+            344,
+            40
+          ]
+        },
+        "LIGHT_01": {
+          "candidates": [
+            "LUMINAIRE_WORKING"
+          ],
+          "pos": [
+            40,
+            40
+          ]
+        },
+        "DECAL_01": {
+          "candidates": [
+            "DECK_GRATE_CLEAN"
+          ],
+          "requires_all": [
+            "place:decal"
+          ],
+          "pos": [
+            40,
+            192
+          ]
+        },
+        "UTILITY_01": {
+          "candidates": [
+            "MAINTENANCE_BENCH_CLEAN"
+          ],
+          "pos": [
+            364,
+            132
+          ]
+        },
+        "ENEMY_01": {
+          "candidates": [
+            "SHIP_SPINDLE",
+            "SHIP_ENVOY"
+          ],
+          "min_room_width": 192,
+          "pos": [
+            344,
+            344
+          ]
+        }
+      },
+      "anchors_resolved": {
+        "WALL_01": "WALL_VENT_GOOED",
+        "FLOOR_PROP_01": "CABLE_REEL_GOOED",
+        "LIGHT_01": "LUMINAIRE_WORKING",
+        "DECAL_01": "DECK_GRATE_CLEAN",
+        "UTILITY_01": "MAINTENANCE_BENCH_CLEAN",
+        "ENEMY_01": "SHIP_ENVOY"
+      }
+    },
+    "SHIP_BRIDGE_B1#9": {
+      "instance_id": "SHIP_BRIDGE_B1#9",
+      "family": "SHIP_BRIDGE",
+      "variant_id": "SHIP_BRIDGE_B1",
+      "theme": "alien",
+      "grid_pos": [
+        0,
+        -3
+      ],
+      "room_width_class": 320,
+      "room_archetype": "operational",
+      "ports": {
+        "SOUTH": {
+          "type": "corridor",
+          "width": 192,
+          "floor": 0,
+          "ceiling": 288,
+          "stair_ok": false,
+          "connected_to": {
+            "room": "SHIP_REACTOR_HALL_A2#12",
+            "port": "NORTH"
+          },
+          "sealed": null
+        },
+        "NORTH": {
+          "type": "open",
+          "width": 256,
+          "floor": 0,
+          "ceiling": 288,
+          "stair_ok": false,
+          "connected_to": {
+            "room": "SHIP_CRYO_LAB_A1#5",
+            "port": "SOUTH"
+          },
+          "sealed": null
+        }
+      },
+      "route_spine": [
+        {
+          "id": "enter",
+          "pos": [
+            192,
+            0
+          ],
+          "type": "room"
+        },
+        {
+          "id": "turn_1",
+          "pos": [
+            132,
+            152
+          ],
+          "type": "turn_left",
+          "ease": 0.4
+        },
+        {
+          "id": "look_1",
+          "pos": [
+            92,
+            192
+          ],
+          "type": "look_point",
+          "target": "FEATURE"
+        },
+        {
+          "id": "turn_2",
+          "pos": [
+            232,
+            252
+          ],
+          "type": "turn_right",
+          "ease": 0.6
+        },
+        {
+          "id": "exit_0",
+          "pos": [
+            192,
+            384
+          ],
+          "type": "room",
+          "port": "NORTH"
+        }
+      ],
+      "anchors": {
+        "WALL_01": {
+          "candidates": [
+            "WARNING_BEACON_BROKEN"
+          ],
+          "requires_all": [
+            "place:wall"
+          ],
+          "pos": [
+            40,
+            344
+          ]
+        },
+        "FLOOR_PROP_01": {
+          "candidates": [
+            "CABLE_REEL_GOOED"
+          ],
+          "pos": [
+            344,
+            40
+          ]
+        },
+        "LIGHT_01": {
+          "candidates": [
+            "LUMINAIRE_WORKING"
+          ],
+          "pos": [
+            40,
+            40
+          ]
+        },
+        "DECAL_01": {
+          "candidates": [
+            "WARNING_PLACARD_DECAL"
+          ],
+          "requires_all": [
+            "place:decal"
+          ],
+          "pos": [
+            40,
+            192
+          ]
+        },
+        "UTILITY_01": {
+          "candidates": [
+            "HOLO_TERMINAL_CLEAN"
+          ],
+          "pos": [
+            364,
+            132
+          ]
+        },
+        "ENEMY_01": {
+          "candidates": [
+            "SHIP_SPINDLE",
+            "SHIP_ENVOY",
+            "SHIP_MAW"
+          ],
+          "min_room_width": 192,
+          "pos": [
+            344,
+            344
+          ]
+        }
+      },
+      "anchors_resolved": {
+        "WALL_01": "WARNING_BEACON_BROKEN",
+        "FLOOR_PROP_01": "CABLE_REEL_GOOED",
+        "LIGHT_01": "LUMINAIRE_WORKING",
+        "DECAL_01": "WARNING_PLACARD_DECAL",
+        "UTILITY_01": "HOLO_TERMINAL_CLEAN",
+        "ENEMY_01": "SHIP_ENVOY"
+      }
+    },
+    "SHIP_REACTOR_HALL_A1#10": {
+      "instance_id": "SHIP_REACTOR_HALL_A1#10",
+      "family": "SHIP_REACTOR_HALL",
+      "variant_id": "SHIP_REACTOR_HALL_A1",
+      "theme": "alien",
+      "grid_pos": [
+        -1,
+        -3
+      ],
+      "room_width_class": 288,
+      "room_archetype": "operational",
+      "ports": {
+        "SOUTH": {
+          "type": "corridor",
+          "width": 192,
+          "floor": 0,
+          "ceiling": 256,
+          "stair_ok": false,
+          "connected_to": {
+            "room": "SHIP_HANGAR_A1#11",
+            "port": "NORTH"
+          },
+          "sealed": null
+        },
+        "NORTH": {
+          "type": "corridor",
+          "width": 192,
+          "floor": 0,
+          "ceiling": 256,
+          "stair_ok": false,
+          "connected_to": {
+            "room": "SHIP_HANGAR_A2#7",
+            "port": "SOUTH"
+          },
+          "sealed": null
+        },
+        "WEST": {
+          "type": "corridor",
+          "width": 128,
+          "floor": 0,
+          "ceiling": 224,
+          "stair_ok": false,
+          "connected_to": {
+            "room": "SHIP_HANGAR_B1#14",
+            "port": "EAST"
+          },
+          "sealed": null
+        }
+      },
+      "route_spine": [
+        {
+          "id": "enter",
+          "pos": [
+            192,
+            0
+          ],
+          "type": "room"
+        },
+        {
+          "id": "turn_1",
+          "pos": [
+            132,
+            152
+          ],
+          "type": "turn_left",
+          "ease": 0.4
+        },
+        {
+          "id": "look_1",
+          "pos": [
+            92,
+            192
+          ],
+          "type": "look_point",
+          "target": "FEATURE"
+        },
+        {
+          "id": "turn_2",
+          "pos": [
+            232,
+            252
+          ],
+          "type": "turn_right",
+          "ease": 0.6
+        },
+        {
+          "id": "exit_0",
+          "pos": [
+            192,
+            384
+          ],
+          "type": "room",
+          "port": "NORTH"
+        },
+        {
+          "id": "exit_1",
+          "pos": [
+            0,
+            192
+          ],
+          "type": "room",
+          "port": "WEST"
+        }
+      ],
+      "anchors": {
+        "WALL_01": {
+          "candidates": [
+            "WALL_VENT_CLEAN"
+          ],
+          "requires_all": [
+            "place:decal"
+          ],
+          "pos": [
+            40,
+            344
+          ]
+        },
+        "FLOOR_PROP_01": {
+          "candidates": [
+            "HAZARD_DRUM_CLEAN",
+            "WASTE_BAG_CLEAN"
+          ],
+          "pos": [
+            344,
+            40
+          ]
+        },
+        "LIGHT_01": {
+          "candidates": [
+            "LUMINAIRE_WORKING"
+          ],
+          "pos": [
+            40,
+            40
+          ]
+        },
+        "DECAL_01": {
+          "candidates": [
+            "DECK_GRATE_CLEAN"
+          ],
+          "requires_all": [
+            "place:decal"
+          ],
+          "pos": [
+            40,
+            192
+          ]
+        },
+        "UTILITY_01": {
+          "candidates": [
+            "REACTOR_CONSOLE_CLEAN"
+          ],
+          "pos": [
+            364,
+            132
+          ]
+        },
+        "ENEMY_01": {
+          "candidates": [
+            "SHIP_SPINDLE",
+            "SHIP_ENVOY",
+            "SHIP_MAW"
+          ],
+          "min_room_width": 192,
+          "pos": [
+            344,
+            344
+          ]
+        }
+      },
+      "anchors_resolved": {
+        "WALL_01": "WALL_VENT_CLEAN",
+        "FLOOR_PROP_01": "HAZARD_DRUM_CLEAN",
+        "LIGHT_01": "LUMINAIRE_WORKING",
+        "DECAL_01": "DECK_GRATE_CLEAN",
+        "UTILITY_01": "REACTOR_CONSOLE_CLEAN",
+        "ENEMY_01": "SHIP_ENVOY"
+      }
+    },
+    "SHIP_HANGAR_A1#11": {
+      "instance_id": "SHIP_HANGAR_A1#11",
+      "family": "SHIP_HANGAR",
+      "variant_id": "SHIP_HANGAR_A1",
+      "theme": "alien",
+      "grid_pos": [
+        -1,
+        -4
+      ],
+      "room_width_class": 384,
+      "room_archetype": "operational",
+      "ports": {
+        "SOUTH": {
+          "type": "open",
+          "width": 256,
+          "floor": 0,
+          "ceiling": 320,
+          "stair_ok": false,
+          "connected_to": {
+            "room": "SHIP_MAINTENANCE_BAY_B1#8",
+            "port": "EAST"
+          },
+          "sealed": null
+        },
+        "NORTH": {
+          "type": "open",
+          "width": 256,
+          "floor": 0,
+          "ceiling": 320,
+          "stair_ok": false,
+          "connected_to": {
+            "room": "SHIP_REACTOR_HALL_A1#10",
+            "port": "SOUTH"
+          },
+          "sealed": null
+        },
+        "EAST": {
+          "type": "corridor",
+          "width": 192,
+          "floor": 0,
+          "ceiling": 256,
+          "stair_ok": false,
+          "door": {
+            "closed": true,
+            "activation_radius": 72,
+            "hold_open_ticks": 60
+          },
+          "connected_to": {
+            "room": "SHIP_REACTOR_HALL_A2#12",
+            "port": "WEST"
+          },
+          "sealed": null
+        }
+      },
+      "route_spine": [
+        {
+          "id": "enter",
+          "pos": [
+            192,
+            0
+          ],
+          "type": "room"
+        },
+        {
+          "id": "turn_1",
+          "pos": [
+            132,
+            152
+          ],
+          "type": "turn_left",
+          "ease": 0.4
+        },
+        {
+          "id": "look_1",
+          "pos": [
+            92,
+            192
+          ],
+          "type": "look_point",
+          "target": "FEATURE"
+        },
+        {
+          "id": "turn_2",
+          "pos": [
+            232,
+            252
+          ],
+          "type": "turn_right",
+          "ease": 0.6
+        },
+        {
+          "id": "exit_0",
+          "pos": [
+            192,
+            384
+          ],
+          "type": "room",
+          "port": "NORTH"
+        },
+        {
+          "id": "exit_1",
+          "pos": [
+            384,
+            192
+          ],
+          "type": "room",
+          "port": "EAST"
+        }
+      ],
+      "anchors": {
+        "WALL_01": {
+          "candidates": [
+            "WARNING_BEACON_WORKING"
+          ],
+          "requires_all": [
+            "place:wall"
+          ],
+          "pos": [
+            40,
+            344
+          ]
+        },
+        "FLOOR_PROP_01": {
+          "candidates": [
+            "CARGO_CRATE_CLEAN",
+            "HAZARD_DRUM_CLEAN"
+          ],
+          "pos": [
+            344,
+            40
+          ]
+        },
+        "LIGHT_01": {
+          "candidates": [
+            "LUMINAIRE_WORKING"
+          ],
+          "pos": [
+            40,
+            40
+          ]
+        },
+        "DECAL_01": {
+          "candidates": [
+            "WARNING_PLACARD_DECAL"
+          ],
+          "requires_all": [
+            "place:decal"
+          ],
+          "pos": [
+            40,
+            192
+          ]
+        },
+        "UTILITY_01": {
+          "candidates": [
+            "OXYGEN_TANK_CLEAN"
+          ],
+          "pos": [
+            364,
+            132
+          ]
+        },
+        "ENEMY_01": {
+          "candidates": [
+            "SHIP_SPINDLE",
+            "SHIP_ENVOY",
+            "SHIP_MAW"
+          ],
+          "min_room_width": 192,
+          "pos": [
+            344,
+            344
+          ]
+        }
+      },
+      "anchors_resolved": {
+        "WALL_01": "WARNING_BEACON_WORKING",
+        "FLOOR_PROP_01": "CARGO_CRATE_CLEAN",
+        "LIGHT_01": "LUMINAIRE_WORKING",
+        "DECAL_01": "WARNING_PLACARD_DECAL",
+        "UTILITY_01": "OXYGEN_TANK_CLEAN",
+        "ENEMY_01": "SHIP_MAW"
+      }
+    },
+    "SHIP_REACTOR_HALL_A2#12": {
+      "instance_id": "SHIP_REACTOR_HALL_A2#12",
+      "family": "SHIP_REACTOR_HALL",
+      "variant_id": "SHIP_REACTOR_HALL_A2",
+      "theme": "alien",
+      "grid_pos": [
+        0,
+        -4
+      ],
+      "room_width_class": 288,
+      "room_archetype": "operational",
+      "ports": {
+        "SOUTH": {
+          "type": "corridor",
+          "width": 192,
+          "floor": 0,
+          "ceiling": 256,
+          "stair_ok": false,
+          "connected_to": {
+            "room": "SHIP_CRYO_LAB_A1#13",
+            "port": "SOUTH"
+          },
+          "sealed": null
+        },
+        "NORTH": {
+          "type": "corridor",
+          "width": 192,
+          "floor": 0,
+          "ceiling": 256,
+          "stair_ok": false,
+          "connected_to": {
+            "room": "SHIP_BRIDGE_B1#9",
+            "port": "SOUTH"
+          },
+          "sealed": null
+        },
+        "WEST": {
+          "type": "corridor",
+          "width": 128,
+          "floor": 0,
+          "ceiling": 224,
+          "stair_ok": false,
+          "connected_to": {
+            "room": "SHIP_HANGAR_A1#11",
+            "port": "EAST"
+          },
+          "sealed": null
+        }
+      },
+      "route_spine": [
+        {
+          "id": "enter",
+          "pos": [
+            192,
+            0
+          ],
+          "type": "room"
+        },
+        {
+          "id": "turn_1",
+          "pos": [
+            252,
+            232
+          ],
+          "type": "turn_right",
+          "ease": 0.5
+        },
+        {
+          "id": "look_1",
+          "pos": [
+            292,
+            192
+          ],
+          "type": "look_point",
+          "target": "FEATURE"
+        },
+        {
+          "id": "turn_2",
+          "pos": [
+            152,
+            132
+          ],
+          "type": "turn_left",
+          "ease": 0.5
+        },
+        {
+          "id": "exit_0",
+          "pos": [
+            192,
+            384
+          ],
+          "type": "room",
+          "port": "NORTH"
+        },
+        {
+          "id": "exit_1",
+          "pos": [
+            0,
+            192
+          ],
+          "type": "room",
+          "port": "WEST"
+        }
+      ],
+      "anchors": {
+        "WALL_01": {
+          "candidates": [
+            "WALL_VENT_CLEAN"
+          ],
+          "requires_all": [
+            "place:decal"
+          ],
+          "pos": [
+            40,
+            344
+          ]
+        },
+        "FLOOR_PROP_01": {
+          "candidates": [
+            "HAZARD_DRUM_CLEAN",
+            "WASTE_BAG_CLEAN"
+          ],
+          "pos": [
+            344,
+            40
+          ]
+        },
+        "LIGHT_01": {
+          "candidates": [
+            "LUMINAIRE_WORKING"
+          ],
+          "pos": [
+            40,
+            40
+          ]
+        },
+        "DECAL_01": {
+          "candidates": [
+            "DECK_GRATE_CLEAN"
+          ],
+          "requires_all": [
+            "place:decal"
+          ],
+          "pos": [
+            40,
+            192
+          ]
+        },
+        "UTILITY_01": {
+          "candidates": [
+            "REACTOR_CONSOLE_CLEAN"
+          ],
+          "pos": [
+            364,
+            132
+          ]
+        },
+        "ENEMY_01": {
+          "candidates": [
+            "SHIP_SPINDLE",
+            "SHIP_ENVOY",
+            "SHIP_MAW"
+          ],
+          "min_room_width": 192,
+          "pos": [
+            344,
+            344
+          ]
+        }
+      },
+      "anchors_resolved": {
+        "WALL_01": "WALL_VENT_CLEAN",
+        "FLOOR_PROP_01": "HAZARD_DRUM_CLEAN",
+        "LIGHT_01": "LUMINAIRE_WORKING",
+        "DECAL_01": "DECK_GRATE_CLEAN",
+        "UTILITY_01": "REACTOR_CONSOLE_CLEAN",
+        "ENEMY_01": "SHIP_MAW"
+      }
+    },
+    "SHIP_CRYO_LAB_A1#13": {
+      "instance_id": "SHIP_CRYO_LAB_A1#13",
+      "family": "SHIP_CRYO_LAB",
+      "variant_id": "SHIP_CRYO_LAB_A1",
+      "theme": "alien",
+      "grid_pos": [
+        1,
+        0
+      ],
+      "room_width_class": 256,
+      "room_archetype": "operational",
+      "ports": {
+        "SOUTH": {
+          "type": "corridor",
+          "width": 128,
+          "floor": 0,
+          "ceiling": 224,
+          "stair_ok": false,
+          "connected_to": {
+            "room": "SHIP_REACTOR_HALL_A2#12",
+            "port": "SOUTH"
+          },
+          "sealed": null
+        },
+        "NORTH": {
+          "type": "corridor",
+          "width": 128,
+          "floor": 0,
+          "ceiling": 224,
+          "stair_ok": false,
+          "connected_to": {
+            "room": "SHIP_REACTOR_HALL_A1#6",
+            "port": "SOUTH"
+          },
+          "sealed": null
+        }
+      },
+      "route_spine": [
+        {
+          "id": "enter",
+          "pos": [
+            192,
+            0
+          ],
+          "type": "room"
+        },
+        {
+          "id": "turn_1",
+          "pos": [
+            132,
+            152
+          ],
+          "type": "turn_left",
+          "ease": 0.4
+        },
+        {
+          "id": "look_1",
+          "pos": [
+            92,
+            192
+          ],
+          "type": "look_point",
+          "target": "FEATURE"
+        },
+        {
+          "id": "turn_2",
+          "pos": [
+            232,
+            252
+          ],
+          "type": "turn_right",
+          "ease": 0.6
+        },
+        {
+          "id": "exit_0",
+          "pos": [
+            192,
+            384
+          ],
+          "type": "room",
+          "port": "NORTH"
+        }
+      ],
+      "anchors": {
+        "WALL_01": {
+          "candidates": [
+            "WARNING_BEACON_WORKING"
+          ],
+          "requires_all": [
+            "place:wall"
+          ],
+          "pos": [
+            40,
+            344
+          ]
+        },
+        "FLOOR_PROP_01": {
+          "candidates": [
+            "SPECIMEN_CANISTER_CLEAN",
+            "BIO_SAMPLE_CLEAN"
+          ],
+          "pos": [
+            344,
+            40
+          ]
+        },
+        "LIGHT_01": {
+          "candidates": [
+            "LUMINAIRE_WORKING"
+          ],
+          "pos": [
+            40,
+            40
+          ]
+        },
+        "DECAL_01": {
+          "candidates": [
+            "WARNING_PLACARD_DECAL"
+          ],
+          "requires_all": [
+            "place:decal"
+          ],
+          "pos": [
+            40,
+            192
+          ]
+        },
+        "UTILITY_01": {
+          "candidates": [
+            "CRYO_POD_INTACT"
+          ],
+          "pos": [
+            364,
+            132
+          ]
+        },
+        "ENEMY_01": {
+          "candidates": [
+            "SHIP_SPINDLE",
+            "SHIP_ENVOY"
+          ],
+          "min_room_width": 192,
+          "pos": [
+            344,
+            344
+          ]
+        }
+      },
+      "anchors_resolved": {
+        "WALL_01": "WARNING_BEACON_WORKING",
+        "FLOOR_PROP_01": "BIO_SAMPLE_CLEAN",
+        "LIGHT_01": "LUMINAIRE_WORKING",
+        "DECAL_01": "WARNING_PLACARD_DECAL",
+        "UTILITY_01": "CRYO_POD_INTACT",
+        "ENEMY_01": "SHIP_ENVOY"
+      }
+    },
+    "SHIP_HANGAR_B1#14": {
+      "instance_id": "SHIP_HANGAR_B1#14",
+      "family": "SHIP_HANGAR",
+      "variant_id": "SHIP_HANGAR_B1",
+      "theme": "alien",
+      "grid_pos": [
+        -2,
+        -3
+      ],
+      "room_width_class": 384,
+      "room_archetype": "distressed",
+      "ports": {
+        "SOUTH": {
+          "type": "open",
+          "width": 256,
+          "floor": 0,
+          "ceiling": 320,
+          "stair_ok": false,
+          "connected_to": {
+            "room": "SHIP_REACTOR_HALL_A1#15",
+            "port": "NORTH"
+          },
+          "sealed": null
+        },
+        "NORTH": {
+          "type": "open",
+          "width": 256,
+          "floor": 0,
+          "ceiling": 320,
+          "stair_ok": false,
+          "connected_to": {
+            "room": "SHIP_REACTOR_HALL_A1#15",
+            "port": "WEST"
+          },
+          "sealed": null
+        },
+        "EAST": {
+          "type": "corridor",
+          "width": 192,
+          "floor": 0,
+          "ceiling": 256,
+          "stair_ok": false,
+          "door": {
+            "closed": true,
+            "activation_radius": 72,
+            "hold_open_ticks": 60
+          },
+          "connected_to": {
+            "room": "SHIP_REACTOR_HALL_A1#10",
+            "port": "WEST"
+          },
+          "sealed": null
+        }
+      },
+      "route_spine": [
+        {
+          "id": "enter",
+          "pos": [
+            192,
+            0
+          ],
+          "type": "room"
+        },
+        {
+          "id": "turn_1",
+          "pos": [
+            132,
+            152
+          ],
+          "type": "turn_left",
+          "ease": 0.4
+        },
+        {
+          "id": "look_1",
+          "pos": [
+            92,
+            192
+          ],
+          "type": "look_point",
+          "target": "FEATURE"
+        },
+        {
+          "id": "turn_2",
+          "pos": [
+            232,
+            252
+          ],
+          "type": "turn_right",
+          "ease": 0.6
+        },
+        {
+          "id": "exit_0",
+          "pos": [
+            192,
+            384
+          ],
+          "type": "room",
+          "port": "NORTH"
+        },
+        {
+          "id": "exit_1",
+          "pos": [
+            384,
+            192
+          ],
+          "type": "room",
+          "port": "EAST"
+        }
+      ],
+      "anchors": {
+        "WALL_01": {
+          "candidates": [
+            "WARNING_BEACON_BROKEN"
+          ],
+          "requires_all": [
+            "place:wall"
+          ],
+          "pos": [
+            40,
+            344
+          ]
+        },
+        "FLOOR_PROP_01": {
+          "candidates": [
+            "CARGO_CRATE_GOOED",
+            "HAZARD_DRUM_GOOED"
+          ],
+          "pos": [
+            344,
+            40
+          ]
+        },
+        "LIGHT_01": {
+          "candidates": [
+            "LUMINAIRE_WORKING"
+          ],
+          "pos": [
+            40,
+            40
+          ]
+        },
+        "DECAL_01": {
+          "candidates": [
+            "WARNING_PLACARD_DECAL"
+          ],
+          "requires_all": [
+            "place:decal"
+          ],
+          "pos": [
+            40,
+            192
+          ]
+        },
+        "UTILITY_01": {
+          "candidates": [
+            "OXYGEN_TANK_CLEAN"
+          ],
+          "pos": [
+            364,
+            132
+          ]
+        },
+        "ENEMY_01": {
+          "candidates": [
+            "SHIP_SPINDLE",
+            "SHIP_ENVOY",
+            "SHIP_MAW"
+          ],
+          "min_room_width": 192,
+          "pos": [
+            344,
+            344
+          ]
+        }
+      },
+      "anchors_resolved": {
+        "WALL_01": "WARNING_BEACON_BROKEN",
+        "FLOOR_PROP_01": "HAZARD_DRUM_GOOED",
+        "LIGHT_01": "LUMINAIRE_WORKING",
+        "DECAL_01": "WARNING_PLACARD_DECAL",
+        "UTILITY_01": "OXYGEN_TANK_CLEAN",
+        "ENEMY_01": "SHIP_ENVOY"
+      }
+    },
+    "SHIP_REACTOR_HALL_A1#15": {
+      "instance_id": "SHIP_REACTOR_HALL_A1#15",
+      "family": "SHIP_REACTOR_HALL",
+      "variant_id": "SHIP_REACTOR_HALL_A1",
+      "theme": "alien",
+      "grid_pos": [
+        0,
+        3
+      ],
+      "room_width_class": 288,
+      "room_archetype": "operational",
+      "ports": {
+        "SOUTH": {
+          "type": "corridor",
+          "width": 192,
+          "floor": 0,
+          "ceiling": 256,
+          "stair_ok": false,
+          "connected_to": {
+            "room": "SHIP_BRIDGE_A1#2",
+            "port": "NORTH"
+          },
+          "sealed": null
+        },
+        "NORTH": {
+          "type": "corridor",
+          "width": 192,
+          "floor": 0,
+          "ceiling": 256,
+          "stair_ok": false,
+          "connected_to": {
+            "room": "SHIP_HANGAR_B1#14",
+            "port": "SOUTH"
+          },
+          "sealed": null
+        },
+        "WEST": {
+          "type": "corridor",
+          "width": 128,
+          "floor": 0,
+          "ceiling": 224,
+          "stair_ok": false,
+          "connected_to": {
+            "room": "SHIP_HANGAR_B1#14",
+            "port": "NORTH"
+          },
+          "sealed": null
+        }
+      },
+      "route_spine": [
+        {
+          "id": "enter",
+          "pos": [
+            192,
+            0
+          ],
+          "type": "room"
+        },
+        {
+          "id": "turn_1",
+          "pos": [
+            132,
+            152
+          ],
+          "type": "turn_left",
+          "ease": 0.4
+        },
+        {
+          "id": "look_1",
+          "pos": [
+            92,
+            192
+          ],
+          "type": "look_point",
+          "target": "FEATURE"
+        },
+        {
+          "id": "turn_2",
+          "pos": [
+            232,
+            252
+          ],
+          "type": "turn_right",
+          "ease": 0.6
+        },
+        {
+          "id": "exit_0",
+          "pos": [
+            192,
+            384
+          ],
+          "type": "room",
+          "port": "NORTH"
+        },
+        {
+          "id": "exit_1",
+          "pos": [
+            0,
+            192
+          ],
+          "type": "room",
+          "port": "WEST"
+        }
+      ],
+      "anchors": {
+        "WALL_01": {
+          "candidates": [
+            "WALL_VENT_CLEAN"
+          ],
+          "requires_all": [
+            "place:decal"
+          ],
+          "pos": [
+            40,
+            344
+          ]
+        },
+        "FLOOR_PROP_01": {
+          "candidates": [
+            "HAZARD_DRUM_CLEAN",
+            "WASTE_BAG_CLEAN"
+          ],
+          "pos": [
+            344,
+            40
+          ]
+        },
+        "LIGHT_01": {
+          "candidates": [
+            "LUMINAIRE_WORKING"
+          ],
+          "pos": [
+            40,
+            40
+          ]
+        },
+        "DECAL_01": {
+          "candidates": [
+            "DECK_GRATE_CLEAN"
+          ],
+          "requires_all": [
+            "place:decal"
+          ],
+          "pos": [
+            40,
+            192
+          ]
+        },
+        "UTILITY_01": {
+          "candidates": [
+            "REACTOR_CONSOLE_CLEAN"
+          ],
+          "pos": [
+            364,
+            132
+          ]
+        },
+        "ENEMY_01": {
+          "candidates": [
+            "SHIP_SPINDLE",
+            "SHIP_ENVOY",
+            "SHIP_MAW"
+          ],
+          "min_room_width": 192,
+          "pos": [
+            344,
+            344
+          ]
+        }
+      },
+      "anchors_resolved": {
+        "WALL_01": "WALL_VENT_CLEAN",
+        "FLOOR_PROP_01": "WASTE_BAG_CLEAN",
+        "LIGHT_01": "LUMINAIRE_WORKING",
+        "DECAL_01": "DECK_GRATE_CLEAN",
+        "UTILITY_01": "REACTOR_CONSOLE_CLEAN",
+        "ENEMY_01": "SHIP_MAW"
+      }
+    }
+  },
+  "log": [
+    "PLACED SHIP_HANGAR_A2#1 at (0, 1) via SHIP_START_A1#0.NORTH",
+    "PLACED SHIP_BRIDGE_A1#2 at (0, 2) via SHIP_HANGAR_A2#1.NORTH",
+    "PLACED SHIP_REACTOR_HALL_A1#3 at (0, -1) via SHIP_START_A1#0.SOUTH",
+    "PLACED SHIP_MAINTENANCE_BAY_B1#4 at (-1, -1) via SHIP_REACTOR_HALL_A1#3.WEST",
+    "PLACED SHIP_CRYO_LAB_A1#5 at (0, -2) via SHIP_REACTOR_HALL_A1#3.SOUTH",
+    "PLACED SHIP_REACTOR_HALL_A1#6 at (1, 1) via SHIP_HANGAR_A2#1.EAST",
+    "PLACED SHIP_HANGAR_A2#7 at (-1, -2) via SHIP_MAINTENANCE_BAY_B1#4.SOUTH",
+    "PLACED SHIP_MAINTENANCE_BAY_B1#8 at (1, 2) via SHIP_REACTOR_HALL_A1#6.NORTH",
+    "SEALED (cell occupied, no compatible back-port): SHIP_HANGAR_A2#7.EAST -> SHIP_SEAL_BULKHEAD",
+    "PLACED SHIP_BRIDGE_B1#9 at (0, -3) via SHIP_CRYO_LAB_A1#5.SOUTH",
+    "PLACED SHIP_REACTOR_HALL_A1#10 at (-1, -3) via SHIP_HANGAR_A2#7.SOUTH",
+    "PLACED SHIP_HANGAR_A1#11 at (-1, -4) via SHIP_REACTOR_HALL_A1#10.SOUTH",
+    "PLACED SHIP_REACTOR_HALL_A2#12 at (0, -4) via SHIP_HANGAR_A1#11.EAST",
+    "PLACED SHIP_CRYO_LAB_A1#13 at (1, 0) via SHIP_REACTOR_HALL_A1#6.SOUTH",
+    "LOOP CLOSED: SHIP_REACTOR_HALL_A2#12.NORTH <-> SHIP_BRIDGE_B1#9.SOUTH",
+    "PLACED SHIP_HANGAR_B1#14 at (-2, -3) via SHIP_REACTOR_HALL_A1#10.WEST",
+    "PLACED SHIP_REACTOR_HALL_A1#15 at (0, 3) via SHIP_BRIDGE_A1#2.NORTH",
+    "LOOP CLOSED (shortcut): SHIP_MAINTENANCE_BAY_B1#8.EAST <-> SHIP_HANGAR_A1#11.SOUTH",
+    "LOOP CLOSED (shortcut): SHIP_REACTOR_HALL_A2#12.SOUTH <-> SHIP_CRYO_LAB_A1#13.SOUTH",
+    "LOOP CLOSED (shortcut): SHIP_HANGAR_B1#14.SOUTH <-> SHIP_REACTOR_HALL_A1#15.NORTH",
+    "LOOP CLOSED (shortcut): SHIP_HANGAR_B1#14.NORTH <-> SHIP_REACTOR_HALL_A1#15.WEST"
+  ]
+}

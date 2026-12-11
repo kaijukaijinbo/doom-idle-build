@@ -1,0 +1,96 @@
+{
+  "pages": [
+    {
+      "file": "atlas_decals_0.png",
+      "width": 912,
+      "height": 132,
+      "sprite_count": 7
+    }
+  ],
+  "sprites": {
+    "MURAL_DECAL.png": {
+      "atlas_file": "atlas_decals_0.png",
+      "page": 0,
+      "x": 2,
+      "y": 2,
+      "w": 128,
+      "h": 128,
+      "u0": 0.002193,
+      "v0": 0.015152,
+      "u1": 0.142544,
+      "v1": 0.984848
+    },
+    "BLOODY_HANDPRINT_DECAL.png": {
+      "atlas_file": "atlas_decals_0.png",
+      "page": 0,
+      "x": 132,
+      "y": 2,
+      "w": 128,
+      "h": 128,
+      "u0": 0.144737,
+      "v0": 0.015152,
+      "u1": 0.285088,
+      "v1": 0.984848
+    },
+    "DECK_GRATE_CLEAN.png": {
+      "atlas_file": "atlas_decals_0.png",
+      "page": 0,
+      "x": 262,
+      "y": 2,
+      "w": 128,
+      "h": 128,
+      "u0": 0.287281,
+      "v0": 0.015152,
+      "u1": 0.427632,
+      "v1": 0.984848
+    },
+    "DECK_GRATE_GOOED.png": {
+      "atlas_file": "atlas_decals_0.png",
+      "page": 0,
+      "x": 392,
+      "y": 2,
+      "w": 128,
+      "h": 128,
+      "u0": 0.429825,
+      "v0": 0.015152,
+      "u1": 0.570175,
+      "v1": 0.984848
+    },
+    "WALL_VENT_CLEAN.png": {
+      "atlas_file": "atlas_decals_0.png",
+      "page": 0,
+      "x": 522,
+      "y": 2,
+      "w": 128,
+      "h": 128,
+      "u0": 0.572368,
+      "v0": 0.015152,
+      "u1": 0.712719,
+      "v1": 0.984848
+    },
+    "WALL_VENT_GOOED.png": {
+      "atlas_file": "atlas_decals_0.png",
+      "page": 0,
+      "x": 652,
+      "y": 2,
+      "w": 128,
+      "h": 128,
+      "u0": 0.714912,
+      "v0": 0.015152,
+      "u1": 0.855263,
+      "v1": 0.984848
+    },
+    "WARNING_PLACARD_DECAL.png": {
+      "atlas_file": "atlas_decals_0.png",
+      "page": 0,
+      "x": 782,
+      "y": 2,
+      "w": 128,
+      "h": 128,
+      "u0": 0.857456,
+      "v0": 0.015152,
+      "u1": 0.997807,
+      "v1": 0.984848
+    }
+  }
+}

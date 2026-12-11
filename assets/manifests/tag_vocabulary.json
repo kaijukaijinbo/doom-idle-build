@@ -1,0 +1,34 @@
+{
+  "theme": [
+    "theme:farmer",
+    "theme:alien"
+  ],
+  "tone": [
+    "tone:clean",
+    "tone:distressed",
+    "tone:grim",
+    "tone:horror"
+  ],
+  "content": [
+    "content:goo",
+    "content:blood",
+    "content:dead_body",
+    "content:organic",
+    "content:industrial",
+    "content:farm",
+    "content:trophy"
+  ],
+  "placement": [
+    "place:wall",
+    "place:floor",
+    "place:ceiling",
+    "place:decal",
+    "place:billboard"
+  ],
+  "functional": [
+    "func:light",
+    "func:cover",
+    "func:blocking",
+    "func:interactive"
+  ]
+}

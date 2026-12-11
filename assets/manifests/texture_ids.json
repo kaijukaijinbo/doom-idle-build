@@ -1,0 +1,32 @@
+{
+  "farmer": {
+    "wall": [
+      "FARM_WALL_BARN_WOOD_A",
+      "FARM_WALL_BARN_WOOD_B",
+      "FARM_WALL_STONE_CELLAR"
+    ],
+    "floor": [
+      "FARM_FLOOR_PLANKS",
+      "FARM_FLOOR_DIRT"
+    ],
+    "ceiling": [
+      "FARM_CEILING_BARN_BEAMS",
+      "FARM_CEILING_STONE_LOW"
+    ]
+  },
+  "alien": {
+    "wall": [
+      "SHIP_WALL_BULKHEAD_A",
+      "SHIP_WALL_BULKHEAD_B",
+      "SHIP_WALL_PANEL"
+    ],
+    "floor": [
+      "SHIP_FLOOR_DECKPLATE",
+      "SHIP_FLOOR_GRATING"
+    ],
+    "ceiling": [
+      "SHIP_CEILING_PANEL",
+      "SHIP_CEILING_PIPES"
+    ]
+  }
+}

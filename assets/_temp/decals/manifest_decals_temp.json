@@ -1,0 +1,117 @@
+{
+  "assets": [
+    {
+      "file": "MURAL_DECAL.png",
+      "id": "MURAL_DECAL",
+      "category": "decal",
+      "canvas": [
+        128,
+        128
+      ],
+      "tags": [
+        "theme:farmer",
+        "place:decal",
+        "tone:clean",
+        "content:farm"
+      ],
+      "temp": true
+    },
+    {
+      "file": "BLOODY_HANDPRINT_DECAL.png",
+      "id": "BLOODY_HANDPRINT_DECAL",
+      "category": "decal",
+      "canvas": [
+        128,
+        128
+      ],
+      "tags": [
+        "theme:farmer",
+        "place:decal",
+        "tone:horror",
+        "content:blood"
+      ],
+      "temp": true
+    },
+    {
+      "file": "DECK_GRATE_CLEAN.png",
+      "id": "DECK_GRATE_CLEAN",
+      "category": "decal",
+      "canvas": [
+        128,
+        128
+      ],
+      "tags": [
+        "theme:alien",
+        "place:floor",
+        "place:decal",
+        "tone:clean"
+      ],
+      "temp": true
+    },
+    {
+      "file": "DECK_GRATE_GOOED.png",
+      "id": "DECK_GRATE_GOOED",
+      "category": "decal",
+      "canvas": [
+        128,
+        128
+      ],
+      "tags": [
+        "theme:alien",
+        "place:floor",
+        "place:decal",
+        "tone:distressed",
+        "content:goo"
+      ],
+      "temp": true
+    },
+    {
+      "file": "WALL_VENT_CLEAN.png",
+      "id": "WALL_VENT_CLEAN",
+      "category": "decal",
+      "canvas": [
+        128,
+        128
+      ],
+      "tags": [
+        "theme:alien",
+        "place:wall",
+        "place:decal",
+        "tone:clean"
+      ],
+      "temp": true
+    },
+    {
+      "file": "WALL_VENT_GOOED.png",
+      "id": "WALL_VENT_GOOED",
+      "category": "decal",
+      "canvas": [
+        128,
+        128
+      ],
+      "tags": [
+        "theme:alien",
+        "place:wall",
+        "place:decal",
+        "tone:distressed",
+        "content:goo"
+      ],
+      "temp": true
+    },
+    {
+      "file": "WARNING_PLACARD_DECAL.png",
+      "id": "WARNING_PLACARD_DECAL",
+      "category": "decal",
+      "canvas": [
+        128,
+        128
+      ],
+      "tags": [
+        "theme:alien",
+        "place:decal",
+        "tone:clean"
+      ],
+      "temp": true
+    }
+  ]
+}

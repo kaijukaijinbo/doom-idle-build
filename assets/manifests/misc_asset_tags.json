@@ -1,0 +1,547 @@
+{
+  "assets": [
+    {
+      "id": "BARREL_CLEAN",
+      "tags": [
+        "theme:farmer",
+        "place:billboard",
+        "content:farm",
+        "tone:clean"
+      ]
+    },
+    {
+      "id": "BARREL_BLOODIED",
+      "tags": [
+        "theme:farmer",
+        "place:billboard",
+        "content:farm",
+        "tone:horror",
+        "content:blood"
+      ]
+    },
+    {
+      "id": "HAY_BALE_CLEAN",
+      "tags": [
+        "theme:farmer",
+        "place:billboard",
+        "content:farm",
+        "tone:clean"
+      ]
+    },
+    {
+      "id": "HAY_BALE_BLOODIED",
+      "tags": [
+        "theme:farmer",
+        "place:billboard",
+        "content:farm",
+        "tone:horror",
+        "content:blood"
+      ]
+    },
+    {
+      "id": "SACK_CLEAN",
+      "tags": [
+        "theme:farmer",
+        "place:billboard",
+        "content:farm",
+        "tone:clean"
+      ]
+    },
+    {
+      "id": "SACK_BLOODIED",
+      "tags": [
+        "theme:farmer",
+        "place:billboard",
+        "content:farm",
+        "tone:horror",
+        "content:blood"
+      ]
+    },
+    {
+      "id": "CRATE_CLEAN",
+      "tags": [
+        "theme:farmer",
+        "place:billboard",
+        "content:farm",
+        "tone:clean"
+      ]
+    },
+    {
+      "id": "CRATE_BLOODIED",
+      "tags": [
+        "theme:farmer",
+        "place:billboard",
+        "content:farm",
+        "tone:horror",
+        "content:blood"
+      ]
+    },
+    {
+      "id": "PALLET_CLEAN",
+      "tags": [
+        "theme:farmer",
+        "place:billboard",
+        "content:farm",
+        "tone:clean"
+      ]
+    },
+    {
+      "id": "PALLET_BLOODIED",
+      "tags": [
+        "theme:farmer",
+        "place:billboard",
+        "content:farm",
+        "tone:horror",
+        "content:blood"
+      ]
+    },
+    {
+      "id": "TOOL_ROLL_CLEAN",
+      "tags": [
+        "theme:farmer",
+        "place:billboard",
+        "content:farm",
+        "tone:clean"
+      ]
+    },
+    {
+      "id": "TOOL_ROLL_BLOODIED",
+      "tags": [
+        "theme:farmer",
+        "place:billboard",
+        "content:farm",
+        "tone:horror",
+        "content:blood"
+      ]
+    },
+    {
+      "id": "CART_WHEEL_CLEAN",
+      "tags": [
+        "theme:farmer",
+        "place:billboard",
+        "content:farm",
+        "tone:clean"
+      ]
+    },
+    {
+      "id": "CART_WHEEL_BLOODIED",
+      "tags": [
+        "theme:farmer",
+        "place:billboard",
+        "content:farm",
+        "tone:horror",
+        "content:blood"
+      ]
+    },
+    {
+      "id": "CHAIN_HOOKS_CLEAN",
+      "tags": [
+        "theme:farmer",
+        "place:billboard",
+        "content:farm",
+        "tone:clean"
+      ]
+    },
+    {
+      "id": "CHAIN_HOOKS_BLOODIED",
+      "tags": [
+        "theme:farmer",
+        "place:billboard",
+        "content:farm",
+        "tone:horror",
+        "content:blood"
+      ]
+    },
+    {
+      "id": "WATER_PUMP_CLEAN",
+      "tags": [
+        "theme:farmer",
+        "place:billboard",
+        "content:farm",
+        "tone:clean"
+      ]
+    },
+    {
+      "id": "WATER_PUMP_BLOODIED",
+      "tags": [
+        "theme:farmer",
+        "place:billboard",
+        "content:farm",
+        "tone:horror",
+        "content:blood"
+      ]
+    },
+    {
+      "id": "DEER_TROPHY_CLEAN",
+      "tags": [
+        "theme:farmer",
+        "place:wall",
+        "content:trophy",
+        "tone:clean"
+      ]
+    },
+    {
+      "id": "DEER_TROPHY_BLOODIED",
+      "tags": [
+        "theme:farmer",
+        "place:wall",
+        "content:trophy",
+        "tone:horror",
+        "content:blood"
+      ]
+    },
+    {
+      "id": "SHOTGUN_RACK_CLEAN",
+      "tags": [
+        "theme:farmer",
+        "place:wall",
+        "content:trophy",
+        "tone:clean"
+      ]
+    },
+    {
+      "id": "SHOTGUN_RACK_BLOODIED",
+      "tags": [
+        "theme:farmer",
+        "place:wall",
+        "content:trophy",
+        "tone:horror",
+        "content:blood"
+      ]
+    },
+    {
+      "id": "LANTERN_WORKING",
+      "tags": [
+        "theme:farmer",
+        "place:billboard",
+        "func:light",
+        "tone:clean"
+      ]
+    },
+    {
+      "id": "LANTERN_BROKEN",
+      "tags": [
+        "theme:farmer",
+        "place:billboard",
+        "func:light",
+        "tone:grim"
+      ]
+    },
+    {
+      "id": "MURAL_DECAL",
+      "tags": [
+        "theme:farmer",
+        "place:decal",
+        "tone:clean",
+        "content:farm"
+      ]
+    },
+    {
+      "id": "BLOODY_HANDPRINT_DECAL",
+      "tags": [
+        "theme:farmer",
+        "place:decal",
+        "tone:horror",
+        "content:blood"
+      ]
+    },
+    {
+      "id": "CARGO_CRATE_CLEAN",
+      "tags": [
+        "theme:alien",
+        "place:billboard",
+        "content:industrial",
+        "tone:clean"
+      ]
+    },
+    {
+      "id": "CARGO_CRATE_GOOED",
+      "tags": [
+        "theme:alien",
+        "place:billboard",
+        "content:industrial",
+        "tone:distressed",
+        "content:goo"
+      ]
+    },
+    {
+      "id": "HAZARD_DRUM_CLEAN",
+      "tags": [
+        "theme:alien",
+        "place:billboard",
+        "content:industrial",
+        "tone:clean"
+      ]
+    },
+    {
+      "id": "HAZARD_DRUM_GOOED",
+      "tags": [
+        "theme:alien",
+        "place:billboard",
+        "content:industrial",
+        "tone:distressed",
+        "content:goo"
+      ]
+    },
+    {
+      "id": "OXYGEN_TANK_CLEAN",
+      "tags": [
+        "theme:alien",
+        "place:billboard",
+        "content:industrial",
+        "tone:clean"
+      ]
+    },
+    {
+      "id": "OXYGEN_TANK_GOOED",
+      "tags": [
+        "theme:alien",
+        "place:billboard",
+        "content:industrial",
+        "tone:distressed",
+        "content:goo"
+      ]
+    },
+    {
+      "id": "CABLE_REEL_CLEAN",
+      "tags": [
+        "theme:alien",
+        "place:billboard",
+        "content:industrial",
+        "tone:clean"
+      ]
+    },
+    {
+      "id": "CABLE_REEL_GOOED",
+      "tags": [
+        "theme:alien",
+        "place:billboard",
+        "content:industrial",
+        "tone:distressed",
+        "content:goo"
+      ]
+    },
+    {
+      "id": "WASTE_BAG_CLEAN",
+      "tags": [
+        "theme:alien",
+        "place:billboard",
+        "content:industrial",
+        "tone:clean"
+      ]
+    },
+    {
+      "id": "WASTE_BAG_GOOED",
+      "tags": [
+        "theme:alien",
+        "place:billboard",
+        "content:industrial",
+        "tone:distressed",
+        "content:goo"
+      ]
+    },
+    {
+      "id": "SPECIMEN_CANISTER_CLEAN",
+      "tags": [
+        "theme:alien",
+        "place:billboard",
+        "content:organic",
+        "tone:clean"
+      ]
+    },
+    {
+      "id": "SPECIMEN_CANISTER_GOOED",
+      "tags": [
+        "theme:alien",
+        "place:billboard",
+        "content:organic",
+        "tone:distressed",
+        "content:goo"
+      ]
+    },
+    {
+      "id": "BIO_SAMPLE_CLEAN",
+      "tags": [
+        "theme:alien",
+        "place:billboard",
+        "content:organic",
+        "tone:clean"
+      ]
+    },
+    {
+      "id": "BIO_SAMPLE_GOOED",
+      "tags": [
+        "theme:alien",
+        "place:billboard",
+        "content:organic",
+        "tone:distressed",
+        "content:goo"
+      ]
+    },
+    {
+      "id": "MAINTENANCE_BENCH_CLEAN",
+      "tags": [
+        "theme:alien",
+        "place:billboard",
+        "func:interactive",
+        "content:industrial",
+        "tone:clean"
+      ]
+    },
+    {
+      "id": "MAINTENANCE_BENCH_GOOED",
+      "tags": [
+        "theme:alien",
+        "place:billboard",
+        "func:interactive",
+        "content:industrial",
+        "tone:distressed",
+        "content:goo"
+      ]
+    },
+    {
+      "id": "HOLO_TERMINAL_CLEAN",
+      "tags": [
+        "theme:alien",
+        "place:billboard",
+        "func:interactive",
+        "content:industrial",
+        "tone:clean"
+      ]
+    },
+    {
+      "id": "HOLO_TERMINAL_GOOED",
+      "tags": [
+        "theme:alien",
+        "place:billboard",
+        "func:interactive",
+        "content:industrial",
+        "tone:distressed",
+        "content:goo"
+      ]
+    },
+    {
+      "id": "REACTOR_CONSOLE_CLEAN",
+      "tags": [
+        "theme:alien",
+        "place:billboard",
+        "func:interactive",
+        "content:industrial",
+        "tone:clean"
+      ]
+    },
+    {
+      "id": "REACTOR_CONSOLE_GOOED",
+      "tags": [
+        "theme:alien",
+        "place:billboard",
+        "func:interactive",
+        "content:industrial",
+        "tone:distressed",
+        "content:goo"
+      ]
+    },
+    {
+      "id": "LUMINAIRE_WORKING",
+      "tags": [
+        "theme:alien",
+        "place:ceiling",
+        "func:light",
+        "tone:clean"
+      ]
+    },
+    {
+      "id": "LUMINAIRE_FLICKERING_BROKEN",
+      "tags": [
+        "theme:alien",
+        "place:ceiling",
+        "func:light",
+        "tone:distressed"
+      ]
+    },
+    {
+      "id": "WARNING_BEACON_WORKING",
+      "tags": [
+        "theme:alien",
+        "place:wall",
+        "func:light",
+        "tone:clean"
+      ]
+    },
+    {
+      "id": "WARNING_BEACON_BROKEN",
+      "tags": [
+        "theme:alien",
+        "place:wall",
+        "func:light",
+        "tone:distressed"
+      ]
+    },
+    {
+      "id": "CRYO_POD_INTACT",
+      "tags": [
+        "theme:alien",
+        "place:billboard",
+        "func:blocking",
+        "tone:clean"
+      ]
+    },
+    {
+      "id": "CRYO_POD_BREACHED_FROM_INSIDE",
+      "tags": [
+        "theme:alien",
+        "place:billboard",
+        "func:blocking",
+        "tone:horror",
+        "content:organic",
+        "content:dead_body"
+      ]
+    },
+    {
+      "id": "DECK_GRATE_CLEAN",
+      "tags": [
+        "theme:alien",
+        "place:floor",
+        "place:decal",
+        "tone:clean"
+      ]
+    },
+    {
+      "id": "DECK_GRATE_GOOED",
+      "tags": [
+        "theme:alien",
+        "place:floor",
+        "place:decal",
+        "tone:distressed",
+        "content:goo"
+      ]
+    },
+    {
+      "id": "WALL_VENT_CLEAN",
+      "tags": [
+        "theme:alien",
+        "place:wall",
+        "place:decal",
+        "tone:clean"
+      ]
+    },
+    {
+      "id": "WALL_VENT_GOOED",
+      "tags": [
+        "theme:alien",
+        "place:wall",
+        "place:decal",
+        "tone:distressed",
+        "content:goo"
+      ]
+    },
+    {
+      "id": "WARNING_PLACARD_DECAL",
+      "tags": [
+        "theme:alien",
+        "place:decal",
+        "tone:clean"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "clean_command": {
+    "goo": 0,
+    "blood": 0,
+    "dead_body": 0
+  },
+  "operational": {
+    "goo": 1,
+    "blood": 0,
+    "dead_body": 0
+  },
+  "distressed": {
+    "goo": 2,
+    "blood": 1,
+    "dead_body": 1
+  },
+  "overrun": {
+    "goo": 3,
+    "blood": 2,
+    "dead_body": 2
+  },
+  "working_farm": {
+    "goo": 0,
+    "blood": 1,
+    "dead_body": 0
+  },
+  "disturbed_farm": {
+    "goo": 0,
+    "blood": 2,
+    "dead_body": 1
+  },
+  "massacre_site": {
+    "goo": 0,
+    "blood": 3,
+    "dead_body": 3
+  }
+}

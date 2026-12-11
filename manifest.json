@@ -1,0 +1,9 @@
+{
+  "name": "DOOM IDLE",
+  "version": "1.0.0",
+  "bundle_chunk": "1 of 3 (minimum viable pipeline)",
+  "description": "Pipeline verification stub -- full app in chunks 2 and 3",
+  "license": "See licenses/THIRD_PARTY_LICENSES.md",
+  "entry_point": "bin/DOOM_IDLE.exe",
+  "launcher": "Launch.vbs"
+}
